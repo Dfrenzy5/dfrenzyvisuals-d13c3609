@@ -212,10 +212,10 @@ function CaseStudyPage() {
         <section id="episode-1" className="mt-12 scroll-mt-24">
           <div className="mb-5">
             <p className="font-display text-[10px] tracking-[0.5em] text-neon-bright">PREMIERING 21 DECEMBER 2026</p>
-            <h2 className="mt-2 font-display text-2xl font-black tracking-[0.14em] text-foreground sm:text-3xl">EPISODE 1 — WATCH NOW</h2>
-            <p className="mt-2 text-sm text-muted-foreground">The first episode of the eight-episode series. Watch here or open it directly on YouTube.</p>
+            <h2 className="mt-2 font-display text-2xl font-black tracking-[0.14em] text-foreground sm:text-3xl">EPISODE 1 — PREMIERE</h2>
+            <p className="mt-2 text-sm text-muted-foreground">The first episode of the eight-episode series premieres on 21 December 2026. Watch here or open the premiere directly on YouTube.</p>
             <a href={`https://youtu.be/${study.episodeYoutube}`} target="_blank" rel="noreferrer" className="mt-5 inline-flex items-center gap-2 rounded-full border-2 border-neon bg-neon/15 px-6 py-3 font-display text-[10px] font-bold tracking-[0.2em] text-neon-bright transition-all hover:bg-neon/25 hover:neon-glow">
-              OPEN EPISODE 1 ON YOUTUBE <Play className="h-3.5 w-3.5 fill-current" />
+              OPEN EPISODE 1 PREMIERE ON YOUTUBE <Play className="h-3.5 w-3.5 fill-current" />
             </a>
           </div>
           <div className="relative overflow-hidden rounded-3xl border border-neon/30 glass-panel">
