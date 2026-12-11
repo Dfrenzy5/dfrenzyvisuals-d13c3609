@@ -177,8 +177,7 @@ function CaseStudyPage() {
       </header>
 
       {/* Official trailer */}
-      <div className="mt-10 mb-4">
-        <p className="font-display text-[10px] tracking-[0.5em] text-neon-bright">WATCH THE OFFICIAL TRAILER</p>
+      <div className="mt-10 mb-4">        <p className="font-display text-[10px] tracking-[0.5em] text-neon-bright">WATCH THE OFFICIAL TRAILER</p>
       </div>
       <div className="relative overflow-hidden rounded-3xl border border-neon/30 glass-panel">
         <div className="relative aspect-video">
@@ -224,6 +223,30 @@ function CaseStudyPage() {
                 className="h-full w-full"
                 src={`https://www.youtube.com/embed/${study.episodeYoutube}`}
                 title={`${study.title} — Episode 1`}
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowFullScreen
+              />
+            </div>
+          </div>
+        </section>
+      )}
+
+      {study.slug === "infidelity-unlimited" && (
+        <section id="episode-2" className="mt-12 scroll-mt-24">
+          <div className="mb-5">
+            <p className="font-display text-[10px] tracking-[0.5em] text-neon-bright">PREMIERING MONDAY, 28 DECEMBER 2026</p>
+            <h2 className="mt-2 font-display text-2xl font-black tracking-[0.14em] text-foreground sm:text-3xl">EPISODE 2 — PREMIERE</h2>
+            <p className="mt-2 text-sm text-muted-foreground">The next chapter of INFIDELITY UNLIMITED premieres on VickiVon TV on Monday, 28 December 2026. Watch the premiere here or open it directly on YouTube.</p>
+            <a href="https://youtu.be/rObCv1rjkgs" target="_blank" rel="noreferrer" className="mt-5 inline-flex items-center gap-2 rounded-full border-2 border-neon bg-neon/15 px-6 py-3 font-display text-[10px] font-bold tracking-[0.2em] text-neon-bright transition-all hover:bg-neon/25 hover:neon-glow">
+              OPEN EPISODE 2 PREMIERE ON YOUTUBE <Play className="h-3.5 w-3.5 fill-current" />
+            </a>
+          </div>
+          <div className="relative overflow-hidden rounded-3xl border border-neon/30 glass-panel">
+            <div className="relative aspect-video">
+              <iframe
+                className="h-full w-full"
+                src="https://www.youtube.com/embed/rObCv1rjkgs"
+                title={`${study.title} — Episode 2`}
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
                 allowFullScreen
               />
@@ -357,5 +380,4 @@ function CaseStudyPage() {
         </div>
       </div>
     </article>
-  );
-}
+  );}
