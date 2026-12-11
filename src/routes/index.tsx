@@ -888,7 +888,7 @@ function Index() {
                 params={{ slug: "infidelity-unlimited" }}
                 className="inline-flex items-center justify-center gap-2 border border-[#00E5FF]/60 bg-[#00E5FF]/10 px-5 py-3 font-display text-[10px] font-bold tracking-[0.18em] text-[#00E5FF] transition hover:bg-[#00E5FF]/20"
               >
-                SERIES & PREMIERE PAGE <ArrowRight className="h-3.5 w-3.5" />
+                SERIES & PREMIERE PAGE <span aria-hidden="true">→</span>
               </Link>
               <a
                 href="https://youtu.be/mPxBxm_r2uU"
@@ -896,7 +896,7 @@ function Index() {
                 rel="noreferrer"
                 className="inline-flex items-center justify-center gap-2 border border-white/30 px-5 py-3 font-display text-[10px] font-bold tracking-[0.18em] text-white transition hover:border-white/70"
               >
-                OPEN ON YOUTUBE <Play className="h-3.5 w-3.5" />
+                OPEN ON YOUTUBE <span aria-hidden="true">▶</span>
               </a>
             </div>
           </div>
