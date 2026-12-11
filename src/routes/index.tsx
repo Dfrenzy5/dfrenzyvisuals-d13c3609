@@ -177,8 +177,7 @@ export const Route = createFileRoute("/")({
                 "@type": "Answer",
                 text: "Usage rights for the delivered work are agreed as part of each project. Source files can also be made available where agreed.",
               },
-            },
-            {
+            },            {
               "@type": "Question",
               name: "How does the AI pipeline change quality?",
               acceptedAnswer: {
@@ -357,8 +356,7 @@ function Index() {
         const radius = 60 + Math.sin(now / 200) * 8;
         const gradient = ctx.createRadialGradient(cx, cy, 0, cx, cy, radius * 2.4);
         gradient.addColorStop(0, `rgba(58, 168, 255, ${0.55 * intensity})`);
-        gradient.addColorStop(0.4, `rgba(0, 213, 255, ${0.25 * intensity})`);
-        gradient.addColorStop(1, "rgba(0,0,0,0)");
+        gradient.addColorStop(0.4, `rgba(0, 213, 255, ${0.25 * intensity})`);        gradient.addColorStop(1, "rgba(0,0,0,0)");
         ctx.fillStyle = gradient;
         ctx.beginPath();
         ctx.arc(cx, cy, radius * 2.4, 0, Math.PI * 2);
@@ -537,8 +535,7 @@ function Index() {
 
       {/* Floating debris / asteroids */}
       <div className="pointer-events-none absolute inset-0 overflow-hidden">
-        {Array.from({ length: 14 }).map((_, i) => {
-          const size = 2 + (i % 4);
+        {Array.from({ length: 14 }).map((_, i) => {          const size = 2 + (i % 4);
           const left = (i * 71) % 100;
           const top = (i * 47) % 100;
           const delay = (i * 0.7) % 6;
@@ -717,8 +714,7 @@ function Index() {
                   "linear-gradient(90deg, transparent, rgba(0,229,255,0.7), transparent)",
                 animation: "hud-scan 1.2s ease-out both",
               }}
-            />
-          )}
+            />          )}
         </div>
 
         {/* Dual CTA */}
@@ -897,6 +893,56 @@ function Index() {
                 className="inline-flex items-center justify-center gap-2 border border-white/30 px-5 py-3 font-display text-[10px] font-bold tracking-[0.18em] text-white transition hover:border-white/70"
               >
                 OPEN ON YOUTUBE <span aria-hidden="true">▶</span>
+              </a>            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="infidelity-episode-2-heading" className="mx-auto w-full max-w-6xl px-6 pb-10">
+      <div className="overflow-hidden rounded-3xl border border-[#00E5FF]/30 bg-[#06111b] shadow-[0_0_30px_rgba(0,229,255,0.08)]">
+        <div className="grid md:grid-cols-[0.9fr_1.1fr]">
+          <div className="relative min-h-[220px] overflow-hidden sm:min-h-[280px]">
+            <img
+              src="https://img.youtube.com/vi/rObCv1rjkgs/maxresdefault.jpg"
+              alt="INFIDELITY UNLIMITED — Episode 2 premiere artwork"
+              className="absolute inset-0 h-full w-full object-cover"
+              loading="lazy"
+              decoding="async"
+              onError={(event) => {
+                event.currentTarget.src = "https://img.youtube.com/vi/rObCv1rjkgs/hqdefault.jpg";
+              }}
+            />
+            <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/10 to-transparent md:bg-gradient-to-r" />
+            <span className="absolute bottom-5 left-5 rounded-full border border-[#00E5FF]/60 bg-black/75 px-4 py-2 font-display text-[9px] font-bold tracking-[0.25em] text-[#00E5FF]">
+              PREMIERES 28 DECEMBER 2026
+            </span>
+          </div>
+          <div className="flex flex-col justify-center p-6 sm:p-10">
+            <p className="font-display text-[10px] tracking-[0.45em] text-[#00E5FF]">
+              THE STORY CONTINUES
+            </p>
+            <h2 id="infidelity-episode-2-heading" className="mt-3 font-display text-2xl font-black tracking-[0.12em] text-white sm:text-3xl">
+              INFIDELITY UNLIMITED — EPISODE 2
+            </h2>
+            <p className="mt-3 text-sm leading-7 text-white/70">
+              Episode 2 premieres on VickiVon TV on Monday, 28 December 2026. Set a reminder and join the next chapter of the series.
+            </p>
+            <div className="mt-6 flex flex-wrap gap-3">
+              <Link
+                to="/portfolio/$slug"
+                params={{ slug: "infidelity-unlimited" }}
+                className="inline-flex items-center justify-center gap-2 border border-[#00E5FF]/60 bg-[#00E5FF]/10 px-5 py-3 font-display text-[10px] font-bold tracking-[0.18em] text-[#00E5FF] transition hover:bg-[#00E5FF]/20"
+              >
+                SERIES & EPISODE PAGE <span aria-hidden="true">→</span>
+              </Link>
+              <a
+                href="https://youtu.be/rObCv1rjkgs"
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex items-center justify-center gap-2 border border-white/30 px-5 py-3 font-display text-[10px] font-bold tracking-[0.18em] text-white transition hover:border-white/70"
+              >
+                EPISODE 2 PREMIERE <span aria-hidden="true">▶</span>
               </a>
             </div>
           </div>
