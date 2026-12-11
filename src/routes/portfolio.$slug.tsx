@@ -205,6 +205,27 @@ function CaseStudyPage() {
         </div>
       </div>
 
+      {study.episodeYoutube && (
+        <section className="mt-12">
+          <div className="mb-5">
+            <p className="font-display text-[10px] tracking-[0.5em] text-neon-bright">PREMIERING 21 DECEMBER 2026</p>
+            <h2 className="mt-2 font-display text-2xl font-black tracking-[0.14em] text-foreground sm:text-3xl">EPISODE 1</h2>
+            <p className="mt-2 text-sm text-muted-foreground">Watch the first episode of the eight-episode series.</p>
+          </div>
+          <div className="relative overflow-hidden rounded-3xl border border-neon/30 glass-panel">
+            <div className="relative aspect-video">
+              <iframe
+                className="h-full w-full"
+                src={`https://www.youtube.com/embed/${study.episodeYoutube}`}
+                title={`${study.title} — Episode 1`}
+                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                allowFullScreen
+              />
+            </div>
+          </div>
+        </section>
+      )}
+
       {/* Written case study */}
       {study.writtenCaseStudy && study.writtenCaseStudy.length > 0 && (
         <div className="mt-10 rounded-3xl border border-neon/15 glass-panel p-8 md:p-12">
