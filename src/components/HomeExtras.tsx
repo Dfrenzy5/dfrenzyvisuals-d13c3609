@@ -5,6 +5,7 @@ import {
   Compass,
   Clapperboard,
   Rocket,
+  Sparkles,
   Trophy,
   Award,
   Star,
