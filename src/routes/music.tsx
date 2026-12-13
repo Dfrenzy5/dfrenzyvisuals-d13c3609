@@ -3,8 +3,7 @@ import { ArrowUpRight, Music2 } from "lucide-react";
 
 const HYPERFOLLOW_URL =
   "https://distrokid.com/hyperfollow/dfrenzyvisuals/infidelity-unlimited";
-const COVER_ART =
-  "https://distrokid.imgix.net/http%3A%2F%2Fgather.fandalism.com%2F14398018--46C81A9C-25D7-4093-8FABC7290896C6A3--0--2205748--FracturedVowsInfidelityUnlimited.png?fm=jpg&q=85&w=1200&s=3910e37148d354f92d3589ccb0e6a28f";
+const COVER_ART = "/Fractured%20Vows_%20Infidelity%20Unlimited.png";
 
 export const Route = createFileRoute("/music")({
   head: () => ({
