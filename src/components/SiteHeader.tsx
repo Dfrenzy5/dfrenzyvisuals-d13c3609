@@ -1,9 +1,10 @@
 import { Link, useRouterState } from "@tanstack/react-router";
-import { Film, DollarSign, Send, Youtube, Instagram, Mail, Sparkles, BookOpen, Newspaper } from "lucide-react";
+import { Film, DollarSign, Send, Youtube, Instagram, Mail, Sparkles, BookOpen, Newspaper, Music2 } from "lucide-react";
 import { useEffect, useState } from "react";
 
 const nav = [
   { to: "/portfolio", label: "PORTFOLIO", Icon: Film },
+  { to: "/music", label: "MUSIC", Icon: Music2 },
   { to: "/journal", label: "JOURNAL", Icon: Newspaper },
   { to: "/blueprint", label: "FREE GUIDE", Icon: BookOpen },
   { to: "/pricing", label: "PRICING", Icon: DollarSign },
@@ -97,15 +98,14 @@ export function SiteHeader() {
           ))}
         </div>
       </div>
-      {/* Mobile nav */}
-      <nav className="mx-auto flex max-w-md items-center justify-center gap-2 px-6 pb-3 md:hidden">
+      <nav className="mx-auto flex max-w-md items-center justify-center gap-2 overflow-x-auto px-4 pb-3 md:hidden">
         {nav.map(({ to, label, Icon }) => {
           const active = pathname === to;
           return (
             <Link
               key={to}
               to={to}
-              className={`flex flex-1 items-center justify-center gap-2 rounded-full border px-3 py-2 font-display text-[10px] font-semibold tracking-[0.2em] ${
+              className={`flex shrink-0 items-center justify-center gap-2 rounded-full border px-3 py-2 font-display text-[10px] font-semibold tracking-[0.12em] ${
                 active
                   ? "border-neon text-neon-bright neon-glow"
                   : "border-neon/20 text-muted-foreground"
