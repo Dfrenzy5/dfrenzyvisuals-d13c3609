@@ -255,6 +255,24 @@ function CaseStudyPage() {
         </section>
       )}
 
+      {study.slug === "infidelity-unlimited" && (
+        <section id="episode-3" className="mt-12 scroll-mt-24">
+          <div className="mb-5">
+            <p className="font-display text-[10px] tracking-[0.5em] text-neon-bright">NOW STREAMING</p>
+            <h2 className="mt-2 font-display text-2xl font-black tracking-[0.14em] text-foreground sm:text-3xl">EPISODE 3 — NOW STREAMING</h2>
+            <p className="mt-2 text-sm text-muted-foreground">The latest episode of INFIDELITY UNLIMITED is now available. Watch here or open Episode 3 directly on YouTube.</p>
+            <a href="https://youtu.be/qPcUXMsSllc" target="_blank" rel="noreferrer" className="mt-5 inline-flex items-center gap-2 rounded-full border-2 border-neon bg-neon/15 px-6 py-3 font-display text-[10px] font-bold tracking-[0.2em] text-neon-bright transition-all hover:bg-neon/25 hover:neon-glow">
+              WATCH EPISODE 3 ON YOUTUBE <Play className="h-3.5 w-3.5 fill-current" />
+            </a>
+          </div>
+          <div className="relative overflow-hidden rounded-3xl border border-neon/30 glass-panel">
+            <div className="relative aspect-video">
+              <iframe className="h-full w-full" src="https://www.youtube.com/embed/qPcUXMsSllc" title="INFIDELITY UNLIMITED — Episode 3" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowFullScreen />
+            </div>
+          </div>
+        </section>
+      )}
+
       {/* Written case study */}
       {study.writtenCaseStudy && study.writtenCaseStudy.length > 0 && (
         <div className="mt-10 rounded-3xl border border-neon/15 glass-panel p-8 md:p-12">
