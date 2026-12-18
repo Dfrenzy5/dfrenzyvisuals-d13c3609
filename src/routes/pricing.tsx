@@ -11,13 +11,13 @@ export const Route = createFileRoute("/pricing")({
       {
         name: "description",
         content:
-          "Production levels for cinematic AI film: Cinematic Content, Cinematic Commercial, Narrative Film, Long-Form & Episodic, and Studio Production. From ₦150,000 — custom quotes for larger projects.",
+          "Production levels for cinematic AI film: Event & Social Promo, Brand Commercial, Narrative Film & Series Pilot, Long-Form & Episodic, and Studio Production. From $750 — custom quotes for larger projects.",
       },
       { property: "og:title", content: "Pricing — Cinematic AI Production | DFRENZY VISUALS" },
       {
         property: "og:description",
         content:
-          "Choose a production level — Cinematic Content, Cinematic Commercial, Narrative Film, Long-Form & Episodic, or Studio Production — or request a custom quote.",
+          "Choose a production level — Event & Social Promo, Brand Commercial, Narrative Film & Series Pilot, Long-Form & Episodic, or Studio Production — or request a custom quote.",
       },
       { property: "og:type", content: "website" },
       { property: "og:url", content: `${SITE_URL}/pricing` },
@@ -48,34 +48,34 @@ type Tier = {
 const tiers: Tier[] = [
   {
     num: "01",
-    name: "CINEMATIC CONTENT",
+    name: "EVENT & SOCIAL PROMO",
     Icon: Sparkles,
-    price: "From ₦150,000",
-    intl: "International: $150+",
+    price: "From $750",
+    intl: "Naira: from ₦1,000,000",
     description:
-      "For brands, creators and businesses that need premium cinematic content without a large production scope.",
+      "Premium cinematic promos for events, launches and social campaigns — music-led, fast-turnaround and built to stop the scroll.",
     includesLabel: "INCLUDES",
     includes: [
-      "15–30 second cinematic video",
+      "15–60 second cinematic promo",
       "Creative concept development",
       "AI-generated cinematic visuals",
-      "Up to 5 visual shots",
-      "Music & basic sound design",
-      "Brand integration",
-      "Professional editing",
+      "Up to 8 shots",
+      "Music & full sound design",
+      "Brand and event information integration",
+      "Professional editing & colour grade",
       "1 revision round",
-      "HD delivery",
+      "1080p HD delivery in your required aspect ratios",
     ],
     idealLabel: "IDEAL FOR",
-    ideal: ["Social media campaigns", "Product teasers", "Brand announcements", "Short promotional content"],
+    ideal: ["Event & conference promos", "Social media campaigns", "Product teasers", "Brand announcements"],
     cta: "START A PROJECT",
   },
   {
     num: "02",
-    name: "CINEMATIC COMMERCIAL",
+    name: "BRAND COMMERCIAL",
     Icon: Clapperboard,
-    price: "From ₦350,000",
-    intl: "International: $300+",
+    price: "From $2,000",
+    intl: "Naira: from ₦2,750,000",
     badge: "MOST POPULAR",
     description: "Our signature production for brands that want advertising that feels like cinema.",
     includesLabel: "INCLUDES",
@@ -87,12 +87,13 @@ const tiers: Tier[] = [
       "Character or product consistency",
       "Multi-scene AI production",
       "Cinematic camera direction",
-      "AI voiceover where required",
+      "Professional voiceover where required",
       "Professional sound design",
       "Music",
       "Colour finishing",
       "2 revision rounds",
       "Multiple delivery formats",
+      "Commercial usage rights",
     ],
     idealLabel: "IDEAL FOR",
     ideal: [
@@ -106,38 +107,34 @@ const tiers: Tier[] = [
   },
   {
     num: "03",
-    name: "NARRATIVE FILM",
+    name: "NARRATIVE FILM & SERIES PILOT",
     Icon: Film,
-    price: "From ₦750,000",
-    intl: "International: $600+",
+    price: "From $2,500",
+    intl: "Naira: from ₦3,500,000",
     description:
-      "For stories that require characters, worlds, dialogue and cinematic continuity — not simply an advertisement.",
+      "For stories that need characters, dialogue and continuity — short films, series pilots and proofs of concept built to be reused across future episodes.",
     includesLabel: "INCLUDES",
     includes: [
-      "60 seconds–3 minutes",
-      "Story development",
-      "Scriptwriting / screenplay refinement",
-      "Character development",
-      "Character consistency across scenes",
-      "Visual development & moodboards",
-      "Multi-scene cinematic production",
-      "Dialogue / AI voice performance",
-      "Advanced VFX where required",
-      "Cinematic sound design",
-      "Music",
-      "Professional editing",
-      "Colour grading",
+      "Up to 60 seconds — longer runtimes priced by scope",
+      "Story development & screenplay refinement",
+      "Character & location design with client approval",
+      "Consistent characters across every shot",
+      "Dialogue with lip-synced performance",
+      "Reusable character reference sheets",
+      "Frame-by-frame continuity QA",
+      "Cinematic sound design & licensed music",
+      "Professional editing & colour grading",
+      "Captions and SRT subtitle file",
+      "Generation & rights records",
       "2 revision rounds",
-      "Final master + social cutdowns",
     ],
     idealLabel: "IDEAL FOR",
     ideal: [
+      "Series pilots & proofs of concept",
       "Short films",
+      "Educational & corporate drama",
       "Brand stories",
       "Film trailers",
-      "Narrative campaigns",
-      "Music visuals",
-      "Concept films",
     ],
     cta: "START A PROJECT",
   },
@@ -146,7 +143,7 @@ const tiers: Tier[] = [
     name: "LONG-FORM & EPISODIC",
     Icon: Tv,
     price: "From $5,000",
-    intl: "Naira pricing available on request",
+    intl: "Naira quotes at the prevailing exchange rate",
     description:
       "For 30-minute narrative films and episodic series — full-length storytelling built for one-off pilots or ongoing monthly production.",
     includesLabel: "INCLUDES",
@@ -174,7 +171,7 @@ const tiers: Tier[] = [
     name: "STUDIO PRODUCTION",
     Icon: Crown,
     price: "CUSTOM QUOTE",
-    intl: "International: Projects start from $1,200+",
+    intl: "Projects start from $25,000",
     premium: true,
     description:
       "For ambitious productions that go beyond a single film. From cinematic short films to episodic productions and feature-length projects, we build a dedicated AI-native production pipeline around the project.",
@@ -212,15 +209,15 @@ const tiers: Tier[] = [
 ];
 
 const addOns: { name: string; price: string }[] = [
-  { name: "ADDITIONAL REVISION ROUND", price: "From ₦50,000" },
-  { name: "ADDITIONAL SOCIAL CUTDOWN", price: "From ₦30,000" },
-  { name: "ADDITIONAL VOICE CHARACTER", price: "From ₦25,000" },
-  { name: "ADDITIONAL SCENE", price: "From ₦75,000" },
-  { name: "ADDITIONAL CHARACTER", price: "From ₦50,000" },
+  { name: "ADDITIONAL REVISION ROUND", price: "From $100" },
+  { name: "ADDITIONAL SOCIAL CUTDOWN", price: "From $75" },
+  { name: "ADDITIONAL VOICE CHARACTER", price: "From $75" },
+  { name: "ADDITIONAL SCENE", price: "From $150" },
+  { name: "ADDITIONAL CHARACTER", price: "From $100" },
+  { name: "HUMAN VOICE ACTORS", price: "Quoted per role, with full buyout" },
   { name: "ADVANCED VFX / COMPLEX ACTION SEQUENCE", price: "Quoted per scene" },
-  { name: "EXTENDED RUNTIME", price: "Quoted according to production complexity" },
   { name: "RUSH PRODUCTION", price: "+25–50%" },
-  { name: "4K / PREMIUM MASTERING", price: "Available on selected projects" },
+  { name: "4K / PREMIUM MASTERING", price: "From $250" },
 ];
 
 const everyProject = [
@@ -230,7 +227,7 @@ const everyProject = [
   },
   {
     title: "AI PRODUCTION",
-    body: "Professional generative workflows selected according to the project's visual requirements.",
+    body: "Professional generative workflows on paid, commercially licensed platforms, selected according to the project's visual requirements.",
   },
   {
     title: "POST-PRODUCTION",
@@ -238,7 +235,7 @@ const everyProject = [
   },
   {
     title: "USAGE RIGHTS",
-    body: "Commercial usage rights for the final delivered master are provided according to the project agreement. Extended licensing, paid-media usage, exclusivity or third-party usage may require additional licensing fees.",
+    body: "On final payment, full rights in the delivered film are assigned to you. Licensed music, voices and talent are cleared for use within the film; paid-media, exclusivity or extended third-party licensing beyond the agreed scope is quoted where required.",
   },
 ];
 
@@ -281,11 +278,6 @@ function TierCard({ t }: { t: Tier }) {
         <div className="font-display text-3xl font-black tracking-tight text-foreground sm:text-4xl">
           {t.price}
         </div>
-        {t.premium && (
-          <div className="mt-2 font-display text-sm font-semibold tracking-[0.1em] text-neon-bright">
-            Projects start from ₦1,500,000
-          </div>
-        )}
         <div className="mt-3 font-display text-base font-semibold tracking-[0.08em] text-neon-bright">
   {t.intl}
 </div>
@@ -350,7 +342,7 @@ function PricingPage() {
                 bring your idea to life.
               </p>
               <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
-                Choose a production level below, or request a custom quote for larger projects.
+                Prices are shown in US dollars with Naira equivalents. Choose a production level below, or request a custom quote for larger projects.
               </p>
             </div>
           </Reveal>
@@ -378,7 +370,9 @@ function PricingPage() {
               <h2 className="font-display text-2xl font-black tracking-[0.15em] text-foreground sm:text-3xl">
                 OPTIONAL PRODUCTION ADD-ONS
               </h2>
-              <p className="mt-3 text-sm text-muted-foreground">Need more from your production?</p>
+              <p className="mt-3 text-sm text-muted-foreground">
+                Need more from your production? Naira equivalents are available on request.
+              </p>
             </div>
           </Reveal>
           <div className="mt-10 grid grid-cols-1 gap-px overflow-hidden rounded-2xl border border-neon/20 bg-neon/15 sm:grid-cols-2 lg:grid-cols-3">
@@ -423,7 +417,7 @@ function PricingPage() {
       {/* Scope protection */}
       <Section className="pt-0">
         <Container>
-          <div className="grid grid-cols-1 gap-8 rounded-2xl border border-neon/15 bg-background/40 p-7 md:grid-cols-2 md:p-9">
+          <div className="grid grid-cols-1 gap-8 rounded-2xl border border-neon/15 bg-background/40 p-7 md:grid-cols-3 md:p-9">
             <div>
               <div className="font-display text-[10px] tracking-[0.4em] text-muted-foreground">
                 REVISION &amp; SCOPE POLICY
@@ -439,9 +433,19 @@ function PricingPage() {
                 PRODUCTION COSTS
               </div>
               <p className="mt-3 text-xs leading-relaxed text-foreground/70">
-                Production fees cover the agreed creative and production scope. Third-party costs such as
-                premium AI generation credits, licensed music, stock assets, specialist services or other
-                external production expenses may be quoted separately where applicable.
+                Prices include AI generation, tool subscriptions and licensed music for the agreed scope.
+                Human voice actors, specialist services and third-party licences beyond the agreed scope are
+                quoted separately before production begins.
+              </p>
+            </div>
+            <div>
+              <div className="font-display text-[10px] tracking-[0.4em] text-muted-foreground">
+                PAYMENT &amp; TERMS
+              </div>
+              <p className="mt-3 text-xs leading-relaxed text-foreground/70">
+                A 50–60% deposit begins production; the balance is due on approval of the final cut, before
+                handover of masters and source files. Watermarked previews are shared for review. Quotes are
+                valid for 30 days and exclude applicable taxes.
               </p>
             </div>
           </div>

@@ -24,6 +24,7 @@ import { Route as JournalIndexRouteImport } from './routes/journal/index'
 import { Route as JournalAiCinemaFestivalEraAfricaRouteImport } from './routes/journal/ai-cinema-festival-era-africa'
 import { Route as JournalAiFilmsAreEnteringRealCinemaRouteImport } from './routes/journal/ai-films-are-entering-real-cinema'
 import { Route as JournalGrokImagineVideo15AiVideoRouteImport } from './routes/journal/grok-imagine-video-1-5-ai-video'
+import { Route as JournalHiggsfield1000000TalentContestRouteImport } from './routes/journal/higgsfield-1000000-talent-contest'
 import { Route as JournalHowMuchDoAiFilmmakersEarn2026RouteImport } from './routes/journal/how-much-do-ai-filmmakers-earn-2026'
 import { Route as JournalHowToCreateConsistentCharactersAiFilmmakingRouteImport } from './routes/journal/how-to-create-consistent-characters-ai-filmmaking'
 import { Route as JournalINeedAVeryGoodAiFilmmakerRouteImport } from './routes/journal/i-need-a-very-good-ai-filmmaker'
@@ -110,6 +111,12 @@ const JournalGrokImagineVideo15AiVideoRoute =
     path: '/grok-imagine-video-1-5-ai-video',
     getParentRoute: () => JournalRoute,
   } as any)
+const JournalHiggsfield1000000TalentContestRoute =
+  JournalHiggsfield1000000TalentContestRouteImport.update({
+    id: '/higgsfield-1000000-talent-contest',
+    path: '/higgsfield-1000000-talent-contest',
+    getParentRoute: () => JournalRoute,
+  } as any)
 const JournalHowMuchDoAiFilmmakersEarn2026Route =
   JournalHowMuchDoAiFilmmakersEarn2026RouteImport.update({
     id: '/how-much-do-ai-filmmakers-earn-2026',
@@ -166,6 +173,7 @@ export interface FileRoutesByFullPath {
   '/journal/ai-cinema-festival-era-africa': typeof JournalAiCinemaFestivalEraAfricaRoute
   '/journal/ai-films-are-entering-real-cinema': typeof JournalAiFilmsAreEnteringRealCinemaRoute
   '/journal/grok-imagine-video-1-5-ai-video': typeof JournalGrokImagineVideo15AiVideoRoute
+  '/journal/higgsfield-1000000-talent-contest': typeof JournalHiggsfield1000000TalentContestRoute
   '/journal/how-much-do-ai-filmmakers-earn-2026': typeof JournalHowMuchDoAiFilmmakersEarn2026Route
   '/journal/how-to-create-consistent-characters-ai-filmmaking': typeof JournalHowToCreateConsistentCharactersAiFilmmakingRoute
   '/journal/i-need-a-very-good-ai-filmmaker': typeof JournalINeedAVeryGoodAiFilmmakerRoute
@@ -188,6 +196,7 @@ export interface FileRoutesByTo {
   '/journal/ai-cinema-festival-era-africa': typeof JournalAiCinemaFestivalEraAfricaRoute
   '/journal/ai-films-are-entering-real-cinema': typeof JournalAiFilmsAreEnteringRealCinemaRoute
   '/journal/grok-imagine-video-1-5-ai-video': typeof JournalGrokImagineVideo15AiVideoRoute
+  '/journal/higgsfield-1000000-talent-contest': typeof JournalHiggsfield1000000TalentContestRoute
   '/journal/how-much-do-ai-filmmakers-earn-2026': typeof JournalHowMuchDoAiFilmmakersEarn2026Route
   '/journal/how-to-create-consistent-characters-ai-filmmaking': typeof JournalHowToCreateConsistentCharactersAiFilmmakingRoute
   '/journal/i-need-a-very-good-ai-filmmaker': typeof JournalINeedAVeryGoodAiFilmmakerRoute
@@ -213,6 +222,7 @@ export interface FileRoutesById {
   '/journal/ai-cinema-festival-era-africa': typeof JournalAiCinemaFestivalEraAfricaRoute
   '/journal/ai-films-are-entering-real-cinema': typeof JournalAiFilmsAreEnteringRealCinemaRoute
   '/journal/grok-imagine-video-1-5-ai-video': typeof JournalGrokImagineVideo15AiVideoRoute
+  '/journal/higgsfield-1000000-talent-contest': typeof JournalHiggsfield1000000TalentContestRoute
   '/journal/how-much-do-ai-filmmakers-earn-2026': typeof JournalHowMuchDoAiFilmmakersEarn2026Route
   '/journal/how-to-create-consistent-characters-ai-filmmaking': typeof JournalHowToCreateConsistentCharactersAiFilmmakingRoute
   '/journal/i-need-a-very-good-ai-filmmaker': typeof JournalINeedAVeryGoodAiFilmmakerRoute
@@ -239,6 +249,7 @@ export interface FileRouteTypes {
     | '/journal/ai-cinema-festival-era-africa'
     | '/journal/ai-films-are-entering-real-cinema'
     | '/journal/grok-imagine-video-1-5-ai-video'
+    | '/journal/higgsfield-1000000-talent-contest'
     | '/journal/how-much-do-ai-filmmakers-earn-2026'
     | '/journal/how-to-create-consistent-characters-ai-filmmaking'
     | '/journal/i-need-a-very-good-ai-filmmaker'
@@ -261,6 +272,7 @@ export interface FileRouteTypes {
     | '/journal/ai-cinema-festival-era-africa'
     | '/journal/ai-films-are-entering-real-cinema'
     | '/journal/grok-imagine-video-1-5-ai-video'
+    | '/journal/higgsfield-1000000-talent-contest'
     | '/journal/how-much-do-ai-filmmakers-earn-2026'
     | '/journal/how-to-create-consistent-characters-ai-filmmaking'
     | '/journal/i-need-a-very-good-ai-filmmaker'
@@ -285,6 +297,7 @@ export interface FileRouteTypes {
     | '/journal/ai-cinema-festival-era-africa'
     | '/journal/ai-films-are-entering-real-cinema'
     | '/journal/grok-imagine-video-1-5-ai-video'
+    | '/journal/higgsfield-1000000-talent-contest'
     | '/journal/how-much-do-ai-filmmakers-earn-2026'
     | '/journal/how-to-create-consistent-characters-ai-filmmaking'
     | '/journal/i-need-a-very-good-ai-filmmaker'
@@ -417,6 +430,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof JournalGrokImagineVideo15AiVideoRouteImport
       parentRoute: typeof JournalRoute
     }
+    '/journal/higgsfield-1000000-talent-contest': {
+      id: '/journal/higgsfield-1000000-talent-contest'
+      path: '/higgsfield-1000000-talent-contest'
+      fullPath: '/journal/higgsfield-1000000-talent-contest'
+      preLoaderRoute: typeof JournalHiggsfield1000000TalentContestRouteImport
+      parentRoute: typeof JournalRoute
+    }
     '/journal/how-much-do-ai-filmmakers-earn-2026': {
       id: '/journal/how-much-do-ai-filmmakers-earn-2026'
       path: '/how-much-do-ai-filmmakers-earn-2026'
@@ -473,6 +493,7 @@ interface JournalRouteChildren {
   JournalAiCinemaFestivalEraAfricaRoute: typeof JournalAiCinemaFestivalEraAfricaRoute
   JournalAiFilmsAreEnteringRealCinemaRoute: typeof JournalAiFilmsAreEnteringRealCinemaRoute
   JournalGrokImagineVideo15AiVideoRoute: typeof JournalGrokImagineVideo15AiVideoRoute
+  JournalHiggsfield1000000TalentContestRoute: typeof JournalHiggsfield1000000TalentContestRoute
   JournalHowMuchDoAiFilmmakersEarn2026Route: typeof JournalHowMuchDoAiFilmmakersEarn2026Route
   JournalHowToCreateConsistentCharactersAiFilmmakingRoute: typeof JournalHowToCreateConsistentCharactersAiFilmmakingRoute
   JournalINeedAVeryGoodAiFilmmakerRoute: typeof JournalINeedAVeryGoodAiFilmmakerRoute
@@ -485,6 +506,8 @@ const JournalRouteChildren: JournalRouteChildren = {
   JournalAiFilmsAreEnteringRealCinemaRoute:
     JournalAiFilmsAreEnteringRealCinemaRoute,
   JournalGrokImagineVideo15AiVideoRoute: JournalGrokImagineVideo15AiVideoRoute,
+  JournalHiggsfield1000000TalentContestRoute:
+    JournalHiggsfield1000000TalentContestRoute,
   JournalHowMuchDoAiFilmmakersEarn2026Route:
     JournalHowMuchDoAiFilmmakersEarn2026Route,
   JournalHowToCreateConsistentCharactersAiFilmmakingRoute:

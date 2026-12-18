@@ -12,11 +12,11 @@ const FAQ_DATA = [
   },
   {
     q: "What AI tools does DFrenzy Visuals use?",
-    a: "Our pipeline includes Grok AI, Seedance 2.5, Higgsfield Cinema Studio, Kling, Veo, Suno, and ElevenLabs for generation, combined with DaVinci Resolve and CapCut for post-production and finishing.",
+    a: "Our pipeline includes Grok AI, Seedance 2.5, Higgsfield Cinema Studio, Kling, Veo, Suno, and ElevenLabs for generation, combined with CapCut for editing and finishing.",
   },
   {
     q: "How much does AI video production cost in Nigeria?",
-    a: "Pricing depends on project scope, length, and complexity. Event promos typically range from ₦350,000 to ₦1,400,000, while flagship narrative or commercial projects are quoted individually based on shot count, revisions, and turnaround time. Contact us for a custom quote.",
+    a: "Pricing depends on scope, runtime and complexity. Event and social promos start from ₦1,000,000 ($750), brand commercials from ₦2,750,000 ($2,000), and narrative films and series pilots from ₦3,500,000 ($2,500). Long-form episodes and studio productions are quoted individually. See our pricing page or contact us for a custom quote.",
   },
   {
     q: "Can DFrenzy Visuals produce a full drama series or short film using AI?",
