@@ -30,6 +30,7 @@ export type Database = {
           source: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           consent_timestamp?: string | null
           created_at?: string
@@ -71,6 +72,7 @@ export type Database = {
           updated_at: string
           window_start: string
         }
+        ComputedFields: never
         Insert: {
           attempts?: number
           client_hash: string
@@ -99,6 +101,7 @@ export type Database = {
           name: string
           project_type: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           email: string
