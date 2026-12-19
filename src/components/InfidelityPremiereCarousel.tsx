@@ -107,7 +107,11 @@ export function InfidelityPremiereCarousel() {
       className="mx-auto w-full max-w-6xl px-6 pt-10 pb-10 sm:pt-14"
       onMouseEnter={() => setHovered(true)}
       onMouseLeave={() => setHovered(false)}
-      onFocus={() => setFocused(true)}
+      onFocus={(e) => {
+        // Pause for keyboard focus only, so a mouse click on an arrow doesn't stop the slideshow for good.
+        const t = e.target as HTMLElement;
+        if (typeof t.matches === "function" && t.matches(":focus-visible")) setFocused(true);
+      }}
       onBlur={(e) => {
         if (!e.currentTarget.contains(e.relatedTarget as Node | null)) setFocused(false);
       }}
