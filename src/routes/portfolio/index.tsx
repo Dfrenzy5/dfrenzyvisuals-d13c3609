@@ -60,11 +60,11 @@ const FILMS: Film[] = [
     id: "infidelity-unlimited",
     slug: "infidelity-unlimited",
     title: "INFIDELITY UNLIMITED",
-    subtitle: "CINEMATIC DRAMA SERIES · EPISODE 3 NOW STREAMING",
+    subtitle: "CINEMATIC DRAMA SERIES · EPISODE 1 PREMIERES 21 DECEMBER",
     category: "AI FILMS",
-    image: "https://img.youtube.com/vi/qPcUXMsSllc/maxresdefault.jpg",
-    youtube: "https://youtu.be/qPcUXMsSllc",
-    description: "A cinematic drama series produced by DFRENZY VISUALS for VickiVon TV. The official trailer and first three episodes are available to watch, with Episode 3 now streaming.",
+    image: "https://img.youtube.com/vi/mPxBxm_r2uU/maxresdefault.jpg",
+    youtube: "https://youtu.be/xf3_syhqi00",
+    description: "An eight-episode cinematic drama series produced by DFRENZY VISUALS for VickiVon TV. Episode 1 premieres on 21 December 2026, followed by Episode 2 on 28 December, Episode 3 on 4 January and Episode 4 on 11 January.",
     productionType: "8-Episode Cinematic Drama Series",
     creativeDirection: "Episodic Drama · Character & Story Continuity",
     client: "VickiVon TV",
@@ -91,14 +91,14 @@ const FILMS: Film[] = [
     slug: "a-mother-in-law-in-a-million",
     dedicatedPage: true,
     title: "A MOTHER-IN-LAW IN A MILLION",
-    subtitle: "AN ORIGINAL AI SHORT FILM",
+    subtitle: "NIGERIAN FAMILY DRAMA · HIGGSFIELD TALENT CONTEST SUBMISSION",
     category: "AI FILMS",
     image: "https://img.youtube.com/vi/jKcOlkqeQs8/maxresdefault.jpg",
     youtube: "https://youtu.be/jKcOlkqeQs8",
-    description: "An original cinematic Nigerian family drama exploring relationships, conflict, love, and reconciliation. Produced by DFRENZY VISUALS.",
+    description: "A Nigerian family drama exploring relationships, conflict, love and reconciliation, submitted to the Higgsfield $1,000,000 Talent Contest. Story by VickiVon. Produced by DFRENZY VISUALS.",
     productionType: "AI Short Film",
     creativeDirection: "Family Drama · Character-Driven Storytelling",
-    client: "DFRENZY VISUALS",
+    client: "Story by VickiVon · Produced by DFRENZY VISUALS",
     tools: "AI-Assisted Film Production, Creative Direction, Editing & Post-Production",
   },
   {
@@ -189,20 +189,6 @@ const FILMS: Film[] = [
     creativeDirection: "Crime-Thriller Cold Open",
     client: "DFRENZY VISUALS",
     tools: "Seedance, Higgsfield Cinema Studio, DaVinci Resolve",
-  },
-  {
-    id: "a-mother-in-law-in-a-million",
-    slug: "a-mother-in-law-in-a-million",
-    title: "A MOTHER-IN-LAW IN A MILLION",
-    subtitle: "HIGGSFIELD $1,000,000 TALENT CONTEST SUBMISSION",
-    category: "AI FILMS",
-    image: "https://img.youtube.com/vi/jKcOlkqeQs8/maxresdefault.jpg",
-    youtube: "https://youtu.be/jKcOlkqeQs8",
-    description: "A Nigerian family drama submitted to the Higgsfield $1,000,000 Talent Contest. Story by VickiVon. Produced by DFRENZY VISUALS.",
-    productionType: "AI Short Film · Contest Submission",
-    creativeDirection: "Nigerian Family Drama",
-    client: "Story by VickiVon · Produced by DFRENZY VISUALS",
-    tools: "AI Film Production, Cinematic Storytelling, Editing & Post-Production",
   },
   {
     id: "the-data-evangelist",
@@ -406,7 +392,7 @@ function PortfolioPage() {
           <img src="https://img.youtube.com/vi/BB2NxsBS6BA/maxresdefault.jpg" alt="THE LEOPARD KING" className="h-full w-full object-cover" />
           <div className="absolute inset-0 bg-gradient-to-t from-background via-background/30 to-transparent" />
           <button
-            onClick={() => setOpen(FILMS[0])}
+            onClick={() => setOpen(FILMS.find((f) => f.id === "the-leopard-king") ?? null)}
             className="absolute inset-0 flex items-center justify-center"
             aria-label="Play THE LEOPARD KING"
           >
@@ -560,7 +546,7 @@ function PortfolioPage() {
                   </p>
                 )}
                 <div className="mt-7 flex flex-wrap gap-3">
-                  {open.dedicatedPage ? (
+                  {open.id === "edo-state-at-35" ? (
                     <Link
                       to="/films/edo-state-at-35"
                       onClick={() => setOpen(null)}

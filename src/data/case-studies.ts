@@ -32,7 +32,7 @@ export const CASE_STUDIES: CaseStudy[] = [
   {
     slug: "infidelity-unlimited",
     title: "INFIDELITY UNLIMITED",
-    subtitle: "Official trailer and first three episodes of the cinematic drama series. Episode 3 is now streaming on YouTube.",
+    subtitle: "Official trailer and premiere schedule for the eight-episode cinematic drama series. Episode 1 premieres on 21 December 2026.",
     category: "Drama Series",
     client: "VickiVon TV",
     year: "2026",
@@ -46,15 +46,15 @@ export const CASE_STUDIES: CaseStudy[] = [
     moodboard: ["Character-led dramatic storytelling", "Cinematic visual treatment", "Continuity across an eight-episode narrative", "Episode-by-episode YouTube release"],
     production: "Production of INFIDELITY UNLIMITED began in March 2026. DFRENZY VISUALS is producing the eight-episode movie series for VickiVon TV.",
     aiPipeline: ["Long-form episodic production planning", "Character and visual continuity across episodes", "AI-assisted cinematic visual production", "Editorial and post-production across the series"],
-    editing: "The official trailer and the first three episodes are presented on this page, with dedicated embedded players for viewers.",
-    outcome: "The official trailer and first three episodes are available to watch on the DFRENZY VISUALS case-study page, with Episode 3 now streaming on YouTube.",
-    impact: ["An eight-episode drama production developed since March 2026", "A dedicated series showcase on the DFRENZY VISUALS website", "Embedded viewing for the first three episodes"],
+    editing: "The official trailer and the episode premieres are presented on this page, with a dedicated embedded player for each premiere.",
+    outcome: "The official trailer is available now, and new episodes premiere weekly on VickiVon TV from 21 December 2026.",
+    impact: ["An eight-episode drama production developed since March 2026", "A dedicated series showcase on the DFRENZY VISUALS website", "Weekly episode premieres from 21 December 2026"],
     tools: ["AI-Assisted Film Production", "Creative Direction", "Cinematic Editing", "Post-Production"],
     writtenCaseStudy: [
       { heading: "About the Series", body: "INFIDELITY UNLIMITED is an eight-episode cinematic drama movie series based on a story by VickiVon. Produced by DFRENZY VISUALS for VickiVon TV, the series brings the story to the screen as a long-form episodic production." },
       { heading: "The Production Journey", body: "Production began in March 2026. The project has been developed as an eight-episode movie series, with DFRENZY VISUALS handling the production for VickiVon TV." },
-      { heading: "Episode Releases", body: "The first three episodes are now presented on this page. Episode 3 is currently available to stream directly from its embedded YouTube player." },
-      { heading: "Production Credits", points: ["Story: VickiVon", "Produced by: DFRENZY VISUALS", "For: VickiVon TV", "Production commenced: March 2026", "Format: Eight-episode movie series", "Episode 1 premiere: 21 December 2026 on YouTube"] }
+      { heading: "Episode Releases", body: "Episodes premiere weekly on VickiVon TV: Episode 1 on 21 December 2026, Episode 2 on 28 December 2026, Episode 3 on 4 January 2027 and Episode 4 on 11 January 2027." },
+      { heading: "Production Credits", points: ["Story: VickiVon", "Produced by: DFRENZY VISUALS", "For: VickiVon TV", "Production commenced: March 2026", "Format: Eight-episode movie series", "Premieres: weekly from 21 December 2026 on VickiVon TV"] }
     ],
   },
   {

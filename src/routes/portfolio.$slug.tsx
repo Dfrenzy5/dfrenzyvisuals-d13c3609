@@ -258,17 +258,27 @@ function CaseStudyPage() {
       {study.slug === "infidelity-unlimited" && (
         <section id="episode-3" className="mt-12 scroll-mt-24">
           <div className="mb-5">
-            <p className="font-display text-[10px] tracking-[0.5em] text-neon-bright">NOW STREAMING</p>
-            <h2 className="mt-2 font-display text-2xl font-black tracking-[0.14em] text-foreground sm:text-3xl">EPISODE 3 — NOW STREAMING</h2>
-            <p className="mt-2 text-sm text-muted-foreground">The latest episode of INFIDELITY UNLIMITED is now available. Watch here or open Episode 3 directly on YouTube.</p>
+            <p className="font-display text-[10px] tracking-[0.5em] text-neon-bright">PREMIERING MONDAY, 4 JANUARY 2027</p>
+            <h2 className="mt-2 font-display text-2xl font-black tracking-[0.14em] text-foreground sm:text-3xl">EPISODE 3 — PREMIERE</h2>
+            <p className="mt-2 text-sm text-muted-foreground">Episode 3 of INFIDELITY UNLIMITED premieres on VickiVon TV on Monday, 4 January 2027. Watch the premiere here or open it directly on YouTube.</p>
             <a href="https://youtu.be/qPcUXMsSllc" target="_blank" rel="noreferrer" className="mt-5 inline-flex items-center gap-2 rounded-full border-2 border-neon bg-neon/15 px-6 py-3 font-display text-[10px] font-bold tracking-[0.2em] text-neon-bright transition-all hover:bg-neon/25 hover:neon-glow">
-              WATCH EPISODE 3 ON YOUTUBE <Play className="h-3.5 w-3.5 fill-current" />
+              OPEN EPISODE 3 PREMIERE ON YOUTUBE <Play className="h-3.5 w-3.5 fill-current" />
             </a>
           </div>
           <div className="relative overflow-hidden rounded-3xl border border-neon/30 glass-panel">
             <div className="relative aspect-video">
               <iframe className="h-full w-full" src="https://www.youtube.com/embed/qPcUXMsSllc" title="INFIDELITY UNLIMITED — Episode 3" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowFullScreen />
             </div>
+          </div>
+        </section>
+      )}
+
+      {study.slug === "infidelity-unlimited" && (
+        <section id="episode-4" className="mt-12 scroll-mt-24">
+          <div className="mb-5">
+            <p className="font-display text-[10px] tracking-[0.5em] text-neon-bright">PREMIERING MONDAY, 11 JANUARY 2027</p>
+            <h2 className="mt-2 font-display text-2xl font-black tracking-[0.14em] text-foreground sm:text-3xl">EPISODE 4 — PREMIERE</h2>
+            <p className="mt-2 text-sm text-muted-foreground">Episode 4 premieres on VickiVon TV on Monday, 11 January 2027. The premiere link will be added here soon.</p>
           </div>
         </section>
       )}

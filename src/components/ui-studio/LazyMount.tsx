@@ -7,7 +7,7 @@ import { useEffect, useRef, useState, type ReactNode } from "react";
  */
 export function LazyMount({
   children,
-  rootMargin = "300px 0px",
+  rootMargin = "1200px 0px",
   minHeight = 400,
   fallback = null,
 }: {

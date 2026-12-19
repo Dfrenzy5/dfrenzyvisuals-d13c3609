@@ -149,8 +149,8 @@ const FEATURED_PROJECTS = [
   {
     slug: "infidelity-unlimited",
     title: "INFIDELITY UNLIMITED",
-    tag: "EPISODE 3 · NOW STREAMING",
-    image: "https://img.youtube.com/vi/qPcUXMsSllc/maxresdefault.jpg",
+    tag: "EPISODE 1 PREMIERES 21 DECEMBER",
+    image: "https://img.youtube.com/vi/mPxBxm_r2uU/maxresdefault.jpg",
   },
   {
     slug: "the-score",
@@ -214,18 +214,18 @@ export function FeaturedProjects() {
 
         <div className="group relative mt-10 overflow-hidden rounded-3xl border border-neon/40 glass-panel transition-all hover:border-neon hover:neon-glow">
           <div className="relative aspect-[21/9] min-h-[250px] overflow-hidden">
-            <img src="https://img.youtube.com/vi/qPcUXMsSllc/maxresdefault.jpg" alt="INFIDELITY UNLIMITED Episode 3" loading="lazy" decoding="async" className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-[1.03]" onError={(event) => { event.currentTarget.src = "https://img.youtube.com/vi/qPcUXMsSllc/hqdefault.jpg"; }} />
+            <img src="https://img.youtube.com/vi/mPxBxm_r2uU/maxresdefault.jpg" alt="INFIDELITY UNLIMITED — Episode 1 premiere" loading="lazy" decoding="async" className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-[1.03]" onError={(event) => { event.currentTarget.src = "https://img.youtube.com/vi/mPxBxm_r2uU/hqdefault.jpg"; }} />
             <div className="absolute inset-0 bg-gradient-to-r from-background/95 via-background/65 to-transparent" />
             <div className="absolute inset-y-0 left-0 flex max-w-2xl flex-col items-start justify-center p-6 sm:p-10 lg:p-14">
-              <span className="rounded-full border border-neon/50 bg-background/70 px-4 py-2 font-display text-[9px] tracking-[0.3em] text-neon-bright backdrop-blur-md">EPISODE 3 · NOW STREAMING</span>
+              <span className="rounded-full border border-neon/50 bg-background/70 px-4 py-2 font-display text-[9px] tracking-[0.3em] text-neon-bright backdrop-blur-md">EPISODE 1 PREMIERES 21 DECEMBER 2026</span>
               <h3 className="mt-5 font-display text-2xl font-black tracking-[0.12em] text-foreground sm:text-4xl lg:text-5xl">INFIDELITY UNLIMITED</h3>
-              <p className="mt-3 max-w-xl text-sm leading-relaxed text-foreground/80">The latest chapter of the cinematic drama series. Produced by DFRENZY VISUALS for VickiVon TV.</p>
+              <p className="mt-3 max-w-xl text-sm leading-relaxed text-foreground/80">The new eight-episode cinematic drama series. Produced by DFRENZY VISUALS for VickiVon TV, with new episodes premiering every Monday.</p>
               <div className="mt-6 flex flex-wrap items-center gap-3">
                 <Link to="/portfolio/$slug" params={{ slug: "infidelity-unlimited" }} className="inline-flex items-center gap-2 rounded-full border border-neon/50 px-5 py-3 font-display text-[10px] tracking-[0.2em] text-foreground transition-all hover:border-neon hover:text-neon-bright">
                   OFFICIAL TRAILER <ArrowRight className="h-3.5 w-3.5" />
                 </Link>
-                <a href="/portfolio/infidelity-unlimited#episode-3" className="inline-flex items-center gap-2 rounded-full border-2 border-neon bg-neon/15 px-6 py-3 font-display text-[10px] font-bold tracking-[0.2em] text-neon-bright shadow-[0_0_24px_rgba(0,255,255,0.14)] transition-all hover:bg-neon/25 hover:neon-glow">
-                  WATCH EPISODE 3 <Play className="h-3.5 w-3.5 fill-current" />
+                <a href="/portfolio/infidelity-unlimited#episode-1" className="inline-flex items-center gap-2 rounded-full border-2 border-neon bg-neon/15 px-6 py-3 font-display text-[10px] font-bold tracking-[0.2em] text-neon-bright shadow-[0_0_24px_rgba(0,255,255,0.14)] transition-all hover:bg-neon/25 hover:neon-glow">
+                  EPISODE 1 PREMIERE <Play className="h-3.5 w-3.5 fill-current" />
                 </a>
               </div>
             </div>
