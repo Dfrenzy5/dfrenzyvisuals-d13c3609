@@ -436,7 +436,7 @@ export function FeaturedShowcase() {
                     <iframe
                       key={p.youtube}
                       className="absolute inset-0 h-full w-full"
-                      src={`https://www.youtube-nocookie.com/embed/${p.youtube}?autoplay=1&mute=1&loop=1&playlist=${p.youtube}&controls=0&modestbranding=1&rel=0&playsinline=1&iv_load_policy=3`}
+                      src={`https://www.youtube.com/embed/${p.youtube}?autoplay=1&mute=1&loop=1&playlist=${p.youtube}&controls=0&modestbranding=1&rel=0&playsinline=1&iv_load_policy=3`}
                       title={`${p.title} preview`}
                       loading="lazy"
                       allow="autoplay; encrypted-media; picture-in-picture"
