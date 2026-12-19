@@ -9,12 +9,12 @@ import {
 } from "@/data/infidelity-episodes";
 import { useNow } from "@/lib/use-now";
 
-const SLIDE_MS = 6000;
+const SLIDE_MS = 3000;
 const SWIPE_PX = 45;
 
 /**
  * Homepage premiere carousel for INFIDELITY UNLIMITED.
- * One banner at a time; slides every 6 seconds, pauses on hover, focus and touch,
+ * One banner at a time; slides every 3 seconds, pauses while touched or keyboard-focused,
  * swipes on phones, and opens on the next episode still to premiere. Each banner
  * switches from "Premieres …" to "Now streaming" once its premiere time has passed.
  */
@@ -24,7 +24,6 @@ export function InfidelityPremiereCarousel() {
   const now = useNow();
 
   const [index, setIndex] = useState(0);
-  const [hovered, setHovered] = useState(false);
   const [focused, setFocused] = useState(false);
   const [touching, setTouching] = useState(false);
   const [reduced, setReduced] = useState(false);
@@ -65,7 +64,7 @@ export function InfidelityPremiereCarousel() {
       return;
     }
     const io = new IntersectionObserver((entries) => setInView(entries.some((e) => e.isIntersecting)), {
-      threshold: 0.35,
+      threshold: 0.2,
     });
     io.observe(el);
     return () => io.disconnect();
@@ -75,9 +74,10 @@ export function InfidelityPremiereCarousel() {
   const next = useCallback(() => setIndex((i) => (i + 1) % count), [count]);
   const prev = useCallback(() => setIndex((i) => (i - 1 + count) % count), [count]);
 
-  const paused = hovered || focused || touching || reduced || !inView || !pageVisible;
+  // Reduced-motion visitors still get the slideshow, just without the sliding animation.
+  const paused = focused || touching || !inView || !pageVisible;
 
-  // Auto-advance. Keyed on index, so any manual move restarts the 6-second count.
+  // Auto-advance. Keyed on index, so any manual move restarts the 3-second count.
   useEffect(() => {
     if (paused || count < 2) return;
     const t = window.setTimeout(next, SLIDE_MS);
@@ -105,8 +105,6 @@ export function InfidelityPremiereCarousel() {
       aria-roledescription="carousel"
       aria-label="INFIDELITY UNLIMITED episode premieres"
       className="mx-auto w-full max-w-6xl px-6 pt-10 pb-10 sm:pt-14"
-      onMouseEnter={() => setHovered(true)}
-      onMouseLeave={() => setHovered(false)}
       onFocus={(e) => {
         // Pause for keyboard focus only, so a mouse click on an arrow doesn't stop the slideshow for good.
         const t = e.target as HTMLElement;
