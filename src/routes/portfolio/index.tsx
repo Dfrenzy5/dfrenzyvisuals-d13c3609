@@ -60,7 +60,7 @@ const FILMS: Film[] = [
     id: "infidelity-unlimited",
     slug: "infidelity-unlimited",
     title: "INFIDELITY UNLIMITED",
-    subtitle: "CINEMATIC DRAMA SERIES · EPISODE 1 PREMIERES 21 DECEMBER",
+    subtitle: "CINEMATIC DRAMA SERIES · NEW EPISODES EVERY MONDAY",
     category: "AI FILMS",
     image: "https://img.youtube.com/vi/mPxBxm_r2uU/maxresdefault.jpg",
     youtube: "https://youtu.be/xf3_syhqi00",

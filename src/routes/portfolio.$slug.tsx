@@ -3,6 +3,8 @@ import { ArrowLeft, ArrowRight, Play } from "lucide-react";
 import { CASE_STUDIES, getCaseStudy } from "@/data/case-studies";
 import type { CaseStudy } from "@/data/case-studies";
 import { SITE_URL } from "@/lib/site";
+import { INFIDELITY_EPISODES, isEpisodeLive } from "@/data/infidelity-episodes";
+import { useNow } from "@/lib/use-now";
 
 export const Route = createFileRoute("/portfolio/$slug")({
   loader: ({ params }) => {
@@ -207,89 +209,7 @@ function CaseStudyPage() {
         </div>
       </div>
 
-      {study.episodeYoutube && (
-        <section id="episode-1" className="mt-12 scroll-mt-24">
-          <div className="mb-5">
-            <p className="font-display text-[10px] tracking-[0.5em] text-neon-bright">PREMIERING 21 DECEMBER 2026</p>
-            <h2 className="mt-2 font-display text-2xl font-black tracking-[0.14em] text-foreground sm:text-3xl">EPISODE 1 — PREMIERE</h2>
-            <p className="mt-2 text-sm text-muted-foreground">The first episode of the eight-episode series premieres on 21 December 2026. Watch here or open the premiere directly on YouTube.</p>
-            <a href={`https://youtu.be/${study.episodeYoutube}`} target="_blank" rel="noreferrer" className="mt-5 inline-flex items-center gap-2 rounded-full border-2 border-neon bg-neon/15 px-6 py-3 font-display text-[10px] font-bold tracking-[0.2em] text-neon-bright transition-all hover:bg-neon/25 hover:neon-glow">
-              OPEN EPISODE 1 PREMIERE ON YOUTUBE <Play className="h-3.5 w-3.5 fill-current" />
-            </a>
-          </div>
-          <div className="relative overflow-hidden rounded-3xl border border-neon/30 glass-panel">
-            <div className="relative aspect-video">
-              <iframe
-                className="h-full w-full"
-                src={`https://www.youtube.com/embed/${study.episodeYoutube}`}
-                title={`${study.title} — Episode 1`}
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                allowFullScreen
-              />
-            </div>
-          </div>
-        </section>
-      )}
-
-      {study.slug === "infidelity-unlimited" && (
-        <section id="episode-2" className="mt-12 scroll-mt-24">
-          <div className="mb-5">
-            <p className="font-display text-[10px] tracking-[0.5em] text-neon-bright">PREMIERING MONDAY, 28 DECEMBER 2026</p>
-            <h2 className="mt-2 font-display text-2xl font-black tracking-[0.14em] text-foreground sm:text-3xl">EPISODE 2 — PREMIERE</h2>
-            <p className="mt-2 text-sm text-muted-foreground">The next chapter of INFIDELITY UNLIMITED premieres on VickiVon TV on Monday, 28 December 2026. Watch the premiere here or open it directly on YouTube.</p>
-            <a href="https://youtu.be/rObCv1rjkgs" target="_blank" rel="noreferrer" className="mt-5 inline-flex items-center gap-2 rounded-full border-2 border-neon bg-neon/15 px-6 py-3 font-display text-[10px] font-bold tracking-[0.2em] text-neon-bright transition-all hover:bg-neon/25 hover:neon-glow">
-              OPEN EPISODE 2 PREMIERE ON YOUTUBE <Play className="h-3.5 w-3.5 fill-current" />
-            </a>
-          </div>
-          <div className="relative overflow-hidden rounded-3xl border border-neon/30 glass-panel">
-            <div className="relative aspect-video">
-              <iframe
-                className="h-full w-full"
-                src="https://www.youtube.com/embed/rObCv1rjkgs"
-                title={`${study.title} — Episode 2`}
-                allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-                allowFullScreen
-              />
-            </div>
-          </div>
-        </section>
-      )}
-
-      {study.slug === "infidelity-unlimited" && (
-        <section id="episode-3" className="mt-12 scroll-mt-24">
-          <div className="mb-5">
-            <p className="font-display text-[10px] tracking-[0.5em] text-neon-bright">PREMIERING MONDAY, 4 JANUARY 2027</p>
-            <h2 className="mt-2 font-display text-2xl font-black tracking-[0.14em] text-foreground sm:text-3xl">EPISODE 3 — PREMIERE</h2>
-            <p className="mt-2 text-sm text-muted-foreground">Episode 3 of INFIDELITY UNLIMITED premieres on VickiVon TV on Monday, 4 January 2027. Watch the premiere here or open it directly on YouTube.</p>
-            <a href="https://youtu.be/qPcUXMsSllc" target="_blank" rel="noreferrer" className="mt-5 inline-flex items-center gap-2 rounded-full border-2 border-neon bg-neon/15 px-6 py-3 font-display text-[10px] font-bold tracking-[0.2em] text-neon-bright transition-all hover:bg-neon/25 hover:neon-glow">
-              OPEN EPISODE 3 PREMIERE ON YOUTUBE <Play className="h-3.5 w-3.5 fill-current" />
-            </a>
-          </div>
-          <div className="relative overflow-hidden rounded-3xl border border-neon/30 glass-panel">
-            <div className="relative aspect-video">
-              <iframe className="h-full w-full" src="https://www.youtube.com/embed/qPcUXMsSllc" title="INFIDELITY UNLIMITED — Episode 3" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowFullScreen />
-            </div>
-          </div>
-        </section>
-      )}
-
-      {study.slug === "infidelity-unlimited" && (
-        <section id="episode-4" className="mt-12 scroll-mt-24">
-          <div className="mb-5">
-            <p className="font-display text-[10px] tracking-[0.5em] text-neon-bright">PREMIERING MONDAY, 11 JANUARY 2027</p>
-            <h2 className="mt-2 font-display text-2xl font-black tracking-[0.14em] text-foreground sm:text-3xl">EPISODE 4 — PREMIERE</h2>
-            <p className="mt-2 text-sm text-muted-foreground">Episode 4 of INFIDELITY UNLIMITED premieres on VickiVon TV on Monday, 11 January 2027. Watch the premiere here or open it directly on YouTube.</p>
-            <a href="https://youtu.be/gS3Mkn9_714" target="_blank" rel="noreferrer" className="mt-5 inline-flex items-center gap-2 rounded-full border-2 border-neon bg-neon/15 px-6 py-3 font-display text-[10px] font-bold tracking-[0.2em] text-neon-bright transition-all hover:bg-neon/25 hover:neon-glow">
-              OPEN EPISODE 4 PREMIERE ON YOUTUBE <Play className="h-3.5 w-3.5 fill-current" />
-            </a>
-          </div>
-          <div className="relative overflow-hidden rounded-3xl border border-neon/30 glass-panel">
-            <div className="relative aspect-video">
-              <iframe className="h-full w-full" src="https://www.youtube.com/embed/gS3Mkn9_714" title="INFIDELITY UNLIMITED — Episode 4" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowFullScreen />
-            </div>
-          </div>
-        </section>
-      )}
+      {study.slug === "infidelity-unlimited" && <InfidelityEpisodeSections />}
 
       {/* Written case study */}
       {study.writtenCaseStudy && study.writtenCaseStudy.length > 0 && (
@@ -417,3 +337,57 @@ function CaseStudyPage() {
       </div>
     </article>
   );}
+
+/**
+ * INFIDELITY UNLIMITED episode sections, built from the shared schedule.
+ * Each section switches from "Premiering …" to "Now streaming" once its premiere time has passed.
+ */
+function InfidelityEpisodeSections() {
+  const now = useNow();
+  return (
+    <>
+      {INFIDELITY_EPISODES.map((ep) => {
+        const live = isEpisodeLive(ep, now);
+        const n = ep.number;
+        return (
+          <section key={n} id={`episode-${n}`} className="mt-12 scroll-mt-24">
+            <div className="mb-5">
+              <p className="font-display text-[10px] tracking-[0.5em] text-neon-bright">
+                {live ? "NOW STREAMING" : `PREMIERING ${ep.dayDateLabel.toUpperCase()} · 7:00 PM WAT`}
+              </p>
+              <h2 className="mt-2 font-display text-2xl font-black tracking-[0.14em] text-foreground sm:text-3xl">
+                EPISODE {n} — {live ? "NOW STREAMING" : "PREMIERE"}
+              </h2>
+              <p className="mt-1 font-display text-xs tracking-[0.2em] text-muted-foreground">{ep.title.toUpperCase()}</p>
+              <p className="mt-2 text-sm text-muted-foreground">
+                {live
+                  ? `Episode ${n} of INFIDELITY UNLIMITED premiered on VickiVon TV on ${ep.dayDateLabel}. Watch it here or open it directly on YouTube.`
+                  : `Episode ${n} of INFIDELITY UNLIMITED premieres on VickiVon TV on ${ep.dayDateLabel} at 7:00 PM (WAT). Watch the premiere here or open it directly on YouTube.`}
+              </p>
+              <a
+                href={`https://youtu.be/${ep.youtubeId}`}
+                target="_blank"
+                rel="noreferrer"
+                className="mt-5 inline-flex items-center gap-2 rounded-full border-2 border-neon bg-neon/15 px-6 py-3 font-display text-[10px] font-bold tracking-[0.2em] text-neon-bright transition-all hover:bg-neon/25 hover:neon-glow"
+              >
+                {live ? `WATCH EPISODE ${n} ON YOUTUBE` : `OPEN EPISODE ${n} PREMIERE ON YOUTUBE`} <Play className="h-3.5 w-3.5 fill-current" />
+              </a>
+            </div>
+            <div className="relative overflow-hidden rounded-3xl border border-neon/30 glass-panel">
+              <div className="relative aspect-video">
+                <iframe
+                  className="h-full w-full"
+                  src={`https://www.youtube.com/embed/${ep.youtubeId}`}
+                  title={`INFIDELITY UNLIMITED — Episode ${n}`}
+                  loading="lazy"
+                  allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+                  allowFullScreen
+                />
+              </div>
+            </div>
+          </section>
+        );
+      })}
+    </>
+  );
+}
