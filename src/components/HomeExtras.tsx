@@ -328,11 +328,13 @@ const AWARDS = [
     Icon: Trophy,
     title: "OVERALL BEST CREATIVE AWARD",
     subtitle: "Klout Unmute 2026",
+    note: "Award-winning film: BEYOND IMAGINATION",
   },
   {
     Icon: Award,
     title: "VOTERS’ CHOICE AWARD",
     subtitle: "Klout Unmute 2026",
+    note: "Award-winning film: BEYOND IMAGINATION",
   },
   {
     Icon: Trophy,
@@ -385,7 +387,7 @@ export function Awards() {
                 {a.title.toUpperCase()}
               </div>
               <div className="mt-1 text-xs text-neon-bright">{a.subtitle}</div>
-              {a.note && <div className="mt-2 text-xs text-muted-foreground">{a.note}</div>}
+              <div className="mt-2 text-xs text-muted-foreground">{a.note}</div>
             </div>
           ))}
         </div>
