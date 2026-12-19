@@ -926,7 +926,7 @@ function Index() {
               INFIDELITY UNLIMITED — EPISODE 2
             </h2>
             <p className="mt-3 text-sm leading-7 text-white/70">
-              Episode 2 premieres on VickiVon TV on Monday, 28 December 2026, followed by Episode 3 on 4 January and Episode 4 on 11 January 2027. Set a reminder and join the next chapter of the series.
+              Episode 2 premieres on VickiVon TV on Monday, 28 December 2026. Set a reminder and join the next chapter of the series.
             </p>
             <div className="mt-6 flex flex-wrap gap-3">
               <Link
@@ -943,6 +943,110 @@ function Index() {
                 className="inline-flex items-center justify-center gap-2 border border-white/30 px-5 py-3 font-display text-[10px] font-bold tracking-[0.18em] text-white transition hover:border-white/70"
               >
                 EPISODE 2 PREMIERE <span aria-hidden="true">▶</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="infidelity-episode-3-heading" className="mx-auto w-full max-w-6xl px-6 pb-10">
+      <div className="overflow-hidden rounded-3xl border border-[#00E5FF]/30 bg-[#06111b] shadow-[0_0_30px_rgba(0,229,255,0.08)]">
+        <div className="grid md:grid-cols-[0.9fr_1.1fr]">
+          <div className="relative min-h-[220px] overflow-hidden sm:min-h-[280px]">
+            <img
+              src="https://img.youtube.com/vi/qPcUXMsSllc/maxresdefault.jpg"
+              alt="INFIDELITY UNLIMITED — Episode 3 premiere artwork"
+              className="absolute inset-0 h-full w-full object-cover"
+              loading="lazy"
+              decoding="async"
+              onError={(event) => {
+                event.currentTarget.src = "https://img.youtube.com/vi/qPcUXMsSllc/hqdefault.jpg";
+              }}
+            />
+            <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/10 to-transparent md:bg-gradient-to-r" />
+            <span className="absolute bottom-5 left-5 rounded-full border border-[#00E5FF]/60 bg-black/75 px-4 py-2 font-display text-[9px] font-bold tracking-[0.25em] text-[#00E5FF]">
+              PREMIERES 4 JANUARY 2027
+            </span>
+          </div>
+          <div className="flex flex-col justify-center p-6 sm:p-10">
+            <p className="font-display text-[10px] tracking-[0.45em] text-[#00E5FF]">
+              EPISODE 3 · THE COST OF TRUTH
+            </p>
+            <h2 id="infidelity-episode-3-heading" className="mt-3 font-display text-2xl font-black tracking-[0.12em] text-white sm:text-3xl">
+              INFIDELITY UNLIMITED — EPISODE 3
+            </h2>
+            <p className="mt-3 text-sm leading-7 text-white/70">
+              Episode 3 premieres on VickiVon TV on Monday, 4 January 2027. Set a reminder for the next chapter of the series.
+            </p>
+            <div className="mt-6 flex flex-wrap gap-3">
+              <Link
+                to="/portfolio/$slug"
+                params={{ slug: "infidelity-unlimited" }}
+                hash="episode-3"
+                className="inline-flex items-center justify-center gap-2 border border-[#00E5FF]/60 bg-[#00E5FF]/10 px-5 py-3 font-display text-[10px] font-bold tracking-[0.18em] text-[#00E5FF] transition hover:bg-[#00E5FF]/20"
+              >
+                SERIES & EPISODE PAGE <span aria-hidden="true">→</span>
+              </Link>
+              <a
+                href="https://youtu.be/qPcUXMsSllc"
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex items-center justify-center gap-2 border border-white/30 px-5 py-3 font-display text-[10px] font-bold tracking-[0.18em] text-white transition hover:border-white/70"
+              >
+                EPISODE 3 PREMIERE <span aria-hidden="true">▶</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="infidelity-episode-4-heading" className="mx-auto w-full max-w-6xl px-6 pb-10">
+      <div className="overflow-hidden rounded-3xl border border-[#00E5FF]/30 bg-[#06111b] shadow-[0_0_30px_rgba(0,229,255,0.08)]">
+        <div className="grid md:grid-cols-[0.9fr_1.1fr]">
+          <div className="relative min-h-[220px] overflow-hidden sm:min-h-[280px]">
+            <img
+              src="https://img.youtube.com/vi/gS3Mkn9_714/maxresdefault.jpg"
+              alt="INFIDELITY UNLIMITED — Episode 4 premiere artwork"
+              className="absolute inset-0 h-full w-full object-cover"
+              loading="lazy"
+              decoding="async"
+              onError={(event) => {
+                event.currentTarget.src = "https://img.youtube.com/vi/gS3Mkn9_714/hqdefault.jpg";
+              }}
+            />
+            <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/10 to-transparent md:bg-gradient-to-r" />
+            <span className="absolute bottom-5 left-5 rounded-full border border-[#00E5FF]/60 bg-black/75 px-4 py-2 font-display text-[9px] font-bold tracking-[0.25em] text-[#00E5FF]">
+              PREMIERES 11 JANUARY 2027
+            </span>
+          </div>
+          <div className="flex flex-col justify-center p-6 sm:p-10">
+            <p className="font-display text-[10px] tracking-[0.45em] text-[#00E5FF]">
+              EPISODE 4 · THE BLIND WOMAN’S GAME
+            </p>
+            <h2 id="infidelity-episode-4-heading" className="mt-3 font-display text-2xl font-black tracking-[0.12em] text-white sm:text-3xl">
+              INFIDELITY UNLIMITED — EPISODE 4
+            </h2>
+            <p className="mt-3 text-sm leading-7 text-white/70">
+              Episode 4 premieres on VickiVon TV on Monday, 11 January 2027. Set a reminder for the next chapter of the series.
+            </p>
+            <div className="mt-6 flex flex-wrap gap-3">
+              <Link
+                to="/portfolio/$slug"
+                params={{ slug: "infidelity-unlimited" }}
+                hash="episode-4"
+                className="inline-flex items-center justify-center gap-2 border border-[#00E5FF]/60 bg-[#00E5FF]/10 px-5 py-3 font-display text-[10px] font-bold tracking-[0.18em] text-[#00E5FF] transition hover:bg-[#00E5FF]/20"
+              >
+                SERIES & EPISODE PAGE <span aria-hidden="true">→</span>
+              </Link>
+              <a
+                href="https://youtu.be/gS3Mkn9_714"
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex items-center justify-center gap-2 border border-white/30 px-5 py-3 font-display text-[10px] font-bold tracking-[0.18em] text-white transition hover:border-white/70"
+              >
+                EPISODE 4 PREMIERE <span aria-hidden="true">▶</span>
               </a>
             </div>
           </div>
