@@ -25,9 +25,6 @@ const FeaturedProjects = lazy(() =>
 const CreativeProcess = lazy(() =>
   import("@/components/HomeExtras").then((m) => ({ default: m.CreativeProcess })),
 );
-const CreativeLab = lazy(() =>
-  import("@/components/HomeExtras").then((m) => ({ default: m.CreativeLab })),
-);
 const Testimonials = lazy(() =>
   import("@/components/HomeSections").then((m) => ({ default: m.Testimonials })),
 );
@@ -941,7 +938,6 @@ function Index() {
       <LazyMount minHeight={640}><Services /></LazyMount>
       <LazyMount minHeight={480}><DirectorsChoice /></LazyMount>
       <LazyMount minHeight={520}><CreativeProcess /></LazyMount>
-      <LazyMount minHeight={520}><CreativeLab /></LazyMount>
       <LazyMount minHeight={520}><Testimonials /></LazyMount>
       <LazyMount minHeight={420}><Awards /></LazyMount>
       <LazyMount minHeight={600}><MeetTheDirector /></LazyMount>

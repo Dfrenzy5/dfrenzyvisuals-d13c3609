@@ -180,7 +180,7 @@ export const CASE_STUDIES: CaseStudy[] = [
     slug: "unbliss",
     title: "UNBLISS",
     subtitle: "UNBLISS — an original DFRENZY VISUALS AI film: a Nollywood-style psychological thriller about a bride whose wedding night is interrupted.",
-    category: "Cinematic Trailer",
+    category: "AI Short Film",
     client: "Independent",
     year: "2025",
     duration: "3 weeks",
@@ -188,14 +188,14 @@ export const CASE_STUDIES: CaseStudy[] = [
     poster: "https://img.youtube.com/vi/aoc6ZZt9DN0/maxresdefault.jpg",
     youtube: "aoc6ZZt9DN0",
     problem:
-      "Deliver a full-cinema trailer for a poetic love story without a live-action shoot budget — while preserving emotional truth, performance nuance, and editorial craft.",
+      "Prove that an AI-generated short film can carry genuine suspense, not just visual spectacle, and take a thriller concept from script to finished, colour-graded film without a camera crew, cast or set.",
     concept:
-      "A hush-toned, memory-tinted vignette where unseen witnesses observe a fracturing romance. Camera language stays intimate; palette leans warm shadow with cool highlight for longing.",
+      "A compact, tension-driven Nollywood-style psychological thriller: a bride whose wedding night is interrupted by an intruder.",
     moodboard: [
-      "Wong Kar-wai chromatic memory",
-      "Rain-glass reflections & shallow focus",
-      "Analog film grain, 35mm halation",
-      "Amber tungsten interiors vs. cyan streetlight",
+      "Nollywood-style psychological thriller",
+      "A wedding night turned to suspense",
+      "Tension-driven, compact storytelling",
+      "A dedicated colour-grade bible for a thriller tone",
     ],
     production:
       "Every frame generated and art-directed inside a curated AI pipeline. Character continuity was locked with reference conditioning; motion beats were storyboarded frame-by-frame before generation.",
@@ -206,15 +206,15 @@ export const CASE_STUDIES: CaseStudy[] = [
       "Face restoration and micro-expression refinement",
     ],
     editing:
-      "Cut and colour-graded in CapCut with a cinema-standard finishing pass. Score built in Logic Pro, layered foley and room tone in Pro Tools for theatrical depth.",
+      "Cut and colour-graded in CapCut, following a dedicated colour-grade bible built for the project's psychological-thriller tone.",
     outcome:
-      "A trailer that reads as a mid-budget indie feature — screened for private audiences and used as the calling card for the studio's cinematic AI capability.",
+      "A finished 90-second AI thriller and a proof of concept for a repeatable AI production workflow, used as the calling card for the studio's cinematic AI capability.",
     impact: [
       "10k+ organic views in first week",
       "Inbound inquiries from 3 production houses",
       "Used as the studio's flagship reel piece",
     ],
-    tools: ["Generative Video Pipeline", "CapCut", "Logic Pro", "Pro Tools"],
+    tools: ["Grok", "CapCut"],
     writtenCaseStudy: [
       {
         heading: "Overview",
@@ -278,7 +278,7 @@ export const CASE_STUDIES: CaseStudy[] = [
       "Reference piece for enterprise pitches",
       "Repurposed into 3 vertical short-form cuts",
     ],
-    tools: ["Generative Video Pipeline", "Cinema 4D", "Premiere Pro", "CapCut"],
+    tools: ["Generative Video Pipeline", "CapCut"],
     writtenCaseStudy: [
       { heading: "Overview", body: "BEYOND HORIZON is a studio-concept AI sci-fi trailer produced by DFRENZY VISUALS. It set out to prove that a sci-fi feature could be pitched with a full 90-second trailer generated end-to-end with AI, without looking synthetic or generic." },
       { heading: "Creative Approach", body: "The trailer is built around humanity on the edge of a new frontier: monolithic, sun-bleached architecture and heroes made small against scale. It earns its stakes through composition rather than exposition.", points: ["Shot-by-shot storyboard first, then targeted AI generation per shot", "Directed camera moves on every wide, push-in and insert", "Three-act trailer structure: tease, escalate, promise", "Sound design built on low-end pressure and negative silence"] },
@@ -316,7 +316,7 @@ export const CASE_STUDIES: CaseStudy[] = [
     outcome:
       "A premium recap film positioning The Business Launch as a must-attend event for founders and operators.",
     impact: ["Lead asset across event channels", "Repurposed into vertical short-form cuts"],
-    tools: ["Premiere Pro", "CapCut", "Logic Pro"],
+    tools: ["CapCut"],
     writtenCaseStudy: [
       { heading: "Overview", body: "THE BUSINESS LAUNCH is an event highlight film produced by DFRENZY VISUALS for The Business Launch, an exclusive one-day event created to inspire, empower and equip founders and operators." },
       { heading: "Creative Approach", body: "The film pairs documentary intimacy with commercial polish: speakers in command, attendees leaning in, and the quiet luxury of a well-run stage.", points: ["Coverage across keynote, breakout sessions, networking and hospitality", "AI-assisted selects and auto-transcription for a fast turnaround", "An editorial luxury grade with warm skin tones and deep blacks", "A highlight edit scored to land on the event's biggest reveals"] },
@@ -360,7 +360,7 @@ export const CASE_STUDIES: CaseStudy[] = [
       "Used in sponsor decks for 2027 edition",
       "Repurposed into speaker sizzles and vertical cuts",
     ],
-    tools: ["Premiere Pro", "CapCut", "Logic Pro"],
+    tools: ["CapCut"],
     writtenCaseStudy: [
       { heading: "Overview", body: "LEGACY BUSINESS SUMMIT 2026 is a premium highlight film produced by DFRENZY VISUALS for the Legacy Business Summit, capturing the energy, prestige and executive presence of one of Africa's leading business summits." },
       { heading: "Creative Approach", body: "The film combines documentary craft with commercial polish, bringing together room tone, keynote intensity, hallway networking and the quiet luxury of a well-run stage.", points: ["Multi-camera coverage across keynote, panels, networking and hospitality", "AI-assisted rough-cut selects and auto-transcription for pull quotes", "Upscaling of legacy source clips for archival inserts", "A score re-arranged to hit keynote reveals and audience swell"] },
@@ -397,7 +397,7 @@ export const CASE_STUDIES: CaseStudy[] = [
     outcome:
       "A launch promo the brand ran across paid social and homepage hero — leading with confidence.",
     impact: ["Paid social lead asset", "Homepage hero video"],
-    tools: ["After Effects", "Premiere Pro", "Generative Pipeline"],
+    tools: ["Generative Pipeline", "CapCut"],
     writtenCaseStudy: [
       { heading: "Overview", body: "FUTURE UNLEASHED is a kinetic brand launch commercial produced by DFRENZY VISUALS, designed to launch a brand into a crowded category with a promo that reads as confident, future-facing and category-defining." },
       { heading: "Creative Approach", body: "Motion is the message: every frame moves, and the brand is felt through pace, type and light rather than described.", points: ["A design-forward pipeline from motion boards to animation and finishing", "Generative texture and B-roll inserts", "A tight kinetic cut with sub-second holds and type-led rhythm", "Sound design synced to every type reveal"] },

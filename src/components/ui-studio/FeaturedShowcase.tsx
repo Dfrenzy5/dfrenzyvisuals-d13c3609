@@ -52,10 +52,10 @@ const PROJECTS: Project[] = [
   {
     slug: "unbliss",
     title: "UNBLISS",
-    category: "Cinematic Trailer",
+    category: "AI Short Film",
     categoryKey: "brand-films",
     summary:
-      "A poetic love story told through unseen witnesses — moody, atmospheric, and emotionally precise.",
+      "A Nollywood-style psychological thriller — a bride's wedding night, interrupted by an intruder.",
     poster: "https://img.youtube.com/vi/aoc6ZZt9DN0/maxresdefault.jpg",
     youtube: "aoc6ZZt9DN0",
     services: "Direction · AI Pipeline · Edit · Sound",
