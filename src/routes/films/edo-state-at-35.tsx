@@ -331,14 +331,14 @@ function EdoStateAt35() {
             <Pipeline
               number="04"
               title="Editing & Assembly"
-              tools="DaVinci Resolve Studio"
+              tools="CapCut"
               text="Editorial assembly, pacing, transitions and visual continuity across the final film."
             />
 
             <Pipeline
               number="05"
               title="Colour & Finishing"
-              tools="DaVinci Resolve Studio"
+              tools="CapCut"
               text="Colour treatment and finishing designed to bring diverse generated assets into a coherent cinematic presentation."
             />
 

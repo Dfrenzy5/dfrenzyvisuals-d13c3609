@@ -1,9 +1,6 @@
 import { Link } from "@tanstack/react-router";
 import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { ArrowLeft, ArrowRight, Play } from "lucide-react";
-import film2 from "@/assets/film-2.jpg";
-import film3 from "@/assets/film-3.jpg";
-import film5 from "@/assets/film-5.jpg";
 
 type Project = {
   slug: string;
@@ -97,44 +94,12 @@ const PROJECTS: Project[] = [
     services: "Direction · Edit · Color · Sound",
     client: "Legacy Business Summit",
   },
-  {
-    slug: "unbreakable",
-    title: "UNBREAKABLE",
-    category: "Music Visual",
-    categoryKey: "music",
-    summary:
-      "A rhythm-driven music visual — bodies of light, high-contrast portraiture, cut sharp to the beat grid.",
-    poster: film2,
-    services: "Direction · Edit · Color",
-  },
-  {
-    slug: "the-last-signal",
-    title: "THE LAST SIGNAL",
-    category: "AI Short Film",
-    categoryKey: "animation",
-    summary:
-      "A near-future short film about the last broadcast leaving Earth — intimate close-ups against a quiet apocalypse.",
-    poster: film3,
-    services: "Direction · Writing · AI Pipeline",
-  },
-  {
-    slug: "echoes-of-tomorrow",
-    title: "ECHOES OF TOMORROW",
-    category: "Atmospheric AI Film",
-    categoryKey: "animation",
-    summary:
-      "A meditative AI film on memory and machine consciousness — long holds, patient camera, dust in light.",
-    poster: film5,
-    services: "Direction · AI Pipeline · Edit · Sound",
-  },
 ];
 
 const FILTERS: { key: string; label: string }[] = [
   { key: "all", label: "All" },
   { key: "commercials", label: "Commercials" },
   { key: "brand-films", label: "Brand Films" },
-  { key: "music", label: "Music" },
-  { key: "animation", label: "Animation" },
 ];
 
 export function FeaturedShowcase() {

@@ -1,7 +1,4 @@
 import tenMinutes from "@/assets/ten-minutes.jpg";
-import film2 from "@/assets/film-2.jpg";
-import film3 from "@/assets/film-3.jpg";
-import film5 from "@/assets/film-5.jpg";
 
 export type CaseStudy = {
   slug: string;
@@ -152,7 +149,7 @@ export const CASE_STUDIES: CaseStudy[] = [
       "Flagship brand short for dfrenzyvisuals.com",
       "Founder-led piece demonstrating full-pipeline range in under a minute",
     ],
-    tools: ["Seedance", "Higgsfield Cinema Studio", "DaVinci Resolve"],
+    tools: ["Seedance", "Higgsfield Cinema Studio", "CapCut"],
     writtenCaseStudy: [
       {
         heading: "Overview",
@@ -174,7 +171,7 @@ export const CASE_STUDIES: CaseStudy[] = [
       },
       {
         heading: "About DFRENZY VISUALS",
-        body: "DFRENZY VISUALS is a Nigerian AI cinematic production studio producing original short films, drama series, and music videos alongside client commercial work — event promo campaigns and brand storytelling for businesses across Lagos, Uyo, and Calabar. The studio's production stack spans Grok AI, Seedance, Higgsfield Cinema Studio, Kling, Veo, and DaVinci Resolve, built around a consistent in-house character and continuity-locking methodology used across every original and client project.",
+        body: "DFRENZY VISUALS is a Nigerian AI cinematic production studio producing original short films, drama series, and music videos alongside client commercial work — event promo campaigns and brand storytelling for businesses across Lagos, Uyo, and Calabar. The studio's production stack spans Grok AI, Seedance, Higgsfield Cinema Studio, Kling, Veo, and CapCut, built around a consistent in-house character and continuity-locking methodology used across every original and client project.",
       },
     ],
   },
@@ -182,7 +179,7 @@ export const CASE_STUDIES: CaseStudy[] = [
   {
     slug: "unbliss",
     title: "UNBLISS",
-    subtitle: "Some love stories have witnesses",
+    subtitle: "UNBLISS — an original DFRENZY VISUALS AI film: a Nollywood-style psychological thriller about a bride whose wedding night is interrupted.",
     category: "Cinematic Trailer",
     client: "Independent",
     year: "2025",
@@ -209,7 +206,7 @@ export const CASE_STUDIES: CaseStudy[] = [
       "Face restoration and micro-expression refinement",
     ],
     editing:
-      "Cut in DaVinci Resolve with cinema-standard color pipeline. Score built in Logic Pro, layered foley and room tone in Pro Tools for theatrical depth.",
+      "Cut and colour-graded in CapCut with a cinema-standard finishing pass. Score built in Logic Pro, layered foley and room tone in Pro Tools for theatrical depth.",
     outcome:
       "A trailer that reads as a mid-budget indie feature — screened for private audiences and used as the calling card for the studio's cinematic AI capability.",
     impact: [
@@ -217,7 +214,7 @@ export const CASE_STUDIES: CaseStudy[] = [
       "Inbound inquiries from 3 production houses",
       "Used as the studio's flagship reel piece",
     ],
-    tools: ["Generative Video Pipeline", "DaVinci Resolve", "Logic Pro", "Pro Tools"],
+    tools: ["Generative Video Pipeline", "CapCut", "Logic Pro", "Pro Tools"],
     writtenCaseStudy: [
       {
         heading: "Overview",
@@ -230,7 +227,7 @@ export const CASE_STUDIES: CaseStudy[] = [
           "Character consistency locking through reference image tagging to prevent identity drift across shots",
           "Start-frame-first generation where each shot's opening frame was generated and approved before being used as the animation anchor",
           "Structured clause-based prompting for reliable shot-to-shot generation",
-          "A full post-production pass with color grading in DaVinci Resolve following a dedicated color-grade bible built for the project's psychological-thriller tone",
+          "A full post-production pass with color grading in CapCut following a dedicated color-grade bible built for the project's psychological-thriller tone",
         ],
       },
       {
@@ -239,14 +236,14 @@ export const CASE_STUDIES: CaseStudy[] = [
       },
       {
         heading: "About DFRENZY VISUALS",
-        body: "DFRENZY VISUALS is a Nigerian AI cinematic production studio producing original short films, drama series, and music videos alongside client commercial work, including event promo campaigns and brand storytelling for businesses across Lagos, Uyo, and Calabar. The studio's production stack spans Grok AI, Seedance, Higgsfield Cinema Studio, Kling, Veo, and DaVinci Resolve, built around a consistent, in-house character and continuity locking methodology used across every original and client project.",
+        body: "DFRENZY VISUALS is a Nigerian AI cinematic production studio producing original short films, drama series, and music videos alongside client commercial work, including event promo campaigns and brand storytelling for businesses across Lagos, Uyo, and Calabar. The studio's production stack spans Grok AI, Seedance, Higgsfield Cinema Studio, Kling, Veo, and CapCut, built around a consistent, in-house character and continuity locking methodology used across every original and client project.",
       },
     ],
   },
   {
     slug: "beyond-horizon",
     title: "BEYOND HORIZON",
-    subtitle: "AI-generated sci-fi feature trailer",
+    subtitle: "BEYOND HORIZON — a DFRENZY VISUALS studio-concept AI film trailer: a 90-second sci-fi feature trailer generated end-to-end with AI.",
     category: "AI Trailer",
     client: "Studio Concept",
     year: "2025",
@@ -281,12 +278,17 @@ export const CASE_STUDIES: CaseStudy[] = [
       "Reference piece for enterprise pitches",
       "Repurposed into 3 vertical short-form cuts",
     ],
-    tools: ["Generative Video Pipeline", "Cinema 4D", "Premiere Pro", "DaVinci Resolve"],
+    tools: ["Generative Video Pipeline", "Cinema 4D", "Premiere Pro", "CapCut"],
+    writtenCaseStudy: [
+      { heading: "Overview", body: "BEYOND HORIZON is a studio-concept AI sci-fi trailer produced by DFRENZY VISUALS. It set out to prove that a sci-fi feature could be pitched with a full 90-second trailer generated end-to-end with AI, without looking synthetic or generic." },
+      { heading: "Creative Approach", body: "The trailer is built around humanity on the edge of a new frontier: monolithic, sun-bleached architecture and heroes made small against scale. It earns its stakes through composition rather than exposition.", points: ["Shot-by-shot storyboard first, then targeted AI generation per shot", "Directed camera moves on every wide, push-in and insert", "Three-act trailer structure: tease, escalate, promise", "Sound design built on low-end pressure and negative silence"] },
+      { heading: "Final Film", body: "Watch BEYOND HORIZON above. It serves as the studio's flagship AI trailer and a reference piece for enterprise pitches, showing that cinematic scale is achievable inside a generative pipeline." },
+    ],
   },
   {
     slug: "the-business-launch",
     title: "THE BUSINESS LAUNCH",
-    subtitle: "An Exclusive One-Day Event to Inspire, Empower & Equip",
+    subtitle: "THE BUSINESS LAUNCH — an AI-assisted event highlight film by DFRENZY VISUALS for The Business Launch, a one-day event to inspire and equip.",
     category: "Event Film",
     client: "The Business Launch",
     year: "2026",
@@ -310,16 +312,21 @@ export const CASE_STUDIES: CaseStudy[] = [
       "Auto-transcription for pull-quote sourcing",
     ],
     editing:
-      "Highlight film cut for momentum, graded in DaVinci Resolve, scored to land on the event's biggest reveals.",
+      "Highlight film cut for momentum, graded in CapCut, scored to land on the event's biggest reveals.",
     outcome:
       "A premium recap film positioning The Business Launch as a must-attend event for founders and operators.",
     impact: ["Lead asset across event channels", "Repurposed into vertical short-form cuts"],
-    tools: ["Premiere Pro", "DaVinci Resolve", "Logic Pro"],
+    tools: ["Premiere Pro", "CapCut", "Logic Pro"],
+    writtenCaseStudy: [
+      { heading: "Overview", body: "THE BUSINESS LAUNCH is an event highlight film produced by DFRENZY VISUALS for The Business Launch, an exclusive one-day event created to inspire, empower and equip founders and operators." },
+      { heading: "Creative Approach", body: "The film pairs documentary intimacy with commercial polish: speakers in command, attendees leaning in, and the quiet luxury of a well-run stage.", points: ["Coverage across keynote, breakout sessions, networking and hospitality", "AI-assisted selects and auto-transcription for a fast turnaround", "An editorial luxury grade with warm skin tones and deep blacks", "A highlight edit scored to land on the event's biggest reveals"] },
+      { heading: "Final Film", body: "Watch THE BUSINESS LAUNCH above. The recap film positions the event as a must-attend date for founders and operators and serves as the lead asset across its channels." },
+    ],
   },
   {
     slug: "legacy-business-summit-2026",
     title: "LEGACY BUSINESS SUMMIT 2026",
-    subtitle: "Premium event coverage & highlight film",
+    subtitle: "LEGACY BUSINESS SUMMIT 2026 — an AI-assisted event highlight film by DFRENZY VISUALS for one of Africa's leading business summits.",
     category: "Event Film",
     client: "Legacy Business Summit",
     year: "2026",
@@ -345,7 +352,7 @@ export const CASE_STUDIES: CaseStudy[] = [
       "Upscale of legacy source clips for archival inserts",
     ],
     editing:
-      "Highlight film cut in Premiere with a color pipeline in Resolve. Score licensed and re-arranged to hit keynote reveals and audience swell.",
+      "Highlight film cut and colour-graded in CapCut. Score licensed and re-arranged to hit keynote reveals and audience swell.",
     outcome:
       "Delivered a premium recap that positions the summit as a category-leading business event and drives applications for the next edition.",
     impact: [
@@ -353,76 +360,17 @@ export const CASE_STUDIES: CaseStudy[] = [
       "Used in sponsor decks for 2027 edition",
       "Repurposed into speaker sizzles and vertical cuts",
     ],
-    tools: ["Premiere Pro", "DaVinci Resolve", "Logic Pro"],
-  },
-  {
-    slug: "unbreakable",
-    title: "UNBREAKABLE",
-    subtitle: "Rhythm-driven music visual",
-    category: "Music Visual",
-    year: "2025",
-    duration: "2 weeks",
-    role: "Direction · Edit · Color",
-    poster: film2,
-    problem:
-      "Turn a bold, defiant track into a visual identity that could carry the artist's rollout — without a music-video-scale budget.",
-    concept:
-      "High-contrast bodies of light — the artist as monument, the frame as stage. Choreography of light replaces choreography of dancers.",
-    moodboard: [
-      "Hiro Murai kinetic framing",
-      "Chiaroscuro portraiture",
-      "Punchy grade, deep magenta shadow",
+    tools: ["Premiere Pro", "CapCut", "Logic Pro"],
+    writtenCaseStudy: [
+      { heading: "Overview", body: "LEGACY BUSINESS SUMMIT 2026 is a premium highlight film produced by DFRENZY VISUALS for the Legacy Business Summit, capturing the energy, prestige and executive presence of one of Africa's leading business summits." },
+      { heading: "Creative Approach", body: "The film combines documentary craft with commercial polish, bringing together room tone, keynote intensity, hallway networking and the quiet luxury of a well-run stage.", points: ["Multi-camera coverage across keynote, panels, networking and hospitality", "AI-assisted rough-cut selects and auto-transcription for pull quotes", "Upscaling of legacy source clips for archival inserts", "A score re-arranged to hit keynote reveals and audience swell"] },
+      { heading: "Final Film", body: "Watch the LEGACY BUSINESS SUMMIT 2026 highlight film above. It is featured across the summit's channels, used in sponsor decks for the 2027 edition and repurposed into speaker sizzles and vertical cuts." },
     ],
-    production:
-      "Look-locked with reference boards, then generated in tight sync with the track's tempo map. Every cut lands on a beat.",
-    aiPipeline: [
-      "Beat-mapped storyboard before generation",
-      "Character consistency across looks",
-      "Motion synthesis timed to BPM",
-    ],
-    editing:
-      "Cut to beat grid in Premiere; grade in Resolve with a bold, punchy contract-forward LUT.",
-    outcome:
-      "A launch visual the artist used across streaming platforms and socials as the anchor of the release week.",
-    impact: ["Release-week anchor asset", "Cut into 4 short-form vertical edits"],
-    tools: ["Generative Video Pipeline", "Premiere Pro", "DaVinci Resolve"],
-  },
-  {
-    slug: "the-last-signal",
-    title: "THE LAST SIGNAL",
-    subtitle: "Near-future AI short film",
-    category: "AI Film",
-    year: "2025",
-    duration: "5 weeks",
-    role: "Direction · Writing · AI Pipeline · Edit",
-    poster: film3,
-    problem:
-      "Tell a full short-film emotional arc — beginning, middle, end — inside an AI pipeline, without losing performance.",
-    concept:
-      "The last broadcast leaving Earth, and the people who hear it. Intimate close-ups against a quiet apocalypse.",
-    moodboard: [
-      "Alfonso Cuarón long-take sensibility",
-      "Muted palette, one hero color",
-      "Handheld intimacy vs. static wide despair",
-    ],
-    production:
-      "Scene-by-scene generation with a locked continuity bible for character, wardrobe, and location.",
-    aiPipeline: [
-      "Continuity-locked character generation",
-      "Long-take motion synthesis with camera pathing",
-      "Restoration + upscale for delivery masters",
-    ],
-    editing:
-      "Edit built around silence. Sound design carries as much narrative weight as picture.",
-    outcome:
-      "A short film that reads as authored cinema — used as the studio's proof of narrative capability inside AI production.",
-    impact: ["Submitted to indie AI film showcases", "Studio narrative proof piece"],
-    tools: ["Generative Video Pipeline", "DaVinci Resolve", "Pro Tools"],
   },
   {
     slug: "future-unleashed",
     title: "FUTURE UNLEASHED",
-    subtitle: "Kinetic brand launch commercial",
+    subtitle: "FUTURE UNLEASHED — a kinetic AI film commercial by DFRENZY VISUALS: a brand launch promo built to feel confident and category-defining.",
     category: "Commercial",
     year: "2025",
     duration: "3 weeks",
@@ -450,43 +398,16 @@ export const CASE_STUDIES: CaseStudy[] = [
       "A launch promo the brand ran across paid social and homepage hero — leading with confidence.",
     impact: ["Paid social lead asset", "Homepage hero video"],
     tools: ["After Effects", "Premiere Pro", "Generative Pipeline"],
-  },
-  {
-    slug: "echoes-of-tomorrow",
-    title: "ECHOES OF TOMORROW",
-    subtitle: "Atmospheric AI short film",
-    category: "AI Film",
-    year: "2025",
-    duration: "4 weeks",
-    role: "Direction · AI Pipeline · Edit · Sound",
-    poster: film5,
-    problem:
-      "Explore memory and machine consciousness in a contemplative AI film without feeling cold or synthetic.",
-    concept:
-      "Memory as landscape. Interiors that breathe. A machine remembering being human.",
-    moodboard: [
-      "Tarkovsky slow observation",
-      "Blade Runner 2049 warmth in decay",
-      "Soft focus, dust in light",
+    writtenCaseStudy: [
+      { heading: "Overview", body: "FUTURE UNLEASHED is a kinetic brand launch commercial produced by DFRENZY VISUALS, designed to launch a brand into a crowded category with a promo that reads as confident, future-facing and category-defining." },
+      { heading: "Creative Approach", body: "Motion is the message: every frame moves, and the brand is felt through pace, type and light rather than described.", points: ["A design-forward pipeline from motion boards to animation and finishing", "Generative texture and B-roll inserts", "A tight kinetic cut with sub-second holds and type-led rhythm", "Sound design synced to every type reveal"] },
+      { heading: "Final Film", body: "Watch FUTURE UNLEASHED above. The launch promo ran as the brand's lead paid-social asset and homepage hero video." },
     ],
-    production:
-      "Slow-cinema pacing generated deliberately — long holds, patient camera moves, minimal cutting.",
-    aiPipeline: [
-      "Long-hold shot generation",
-      "Environmental consistency across scenes",
-      "Grain and halation finishing",
-    ],
-    editing:
-      "Cut to breathe. Score composed to sit under, not over. Foley layered for physical presence.",
-    outcome:
-      "A meditative short showcasing the studio's atmospheric range beyond kinetic commercial work.",
-    impact: ["Studio atmospheric range proof piece", "Portfolio contemplative anchor"],
-    tools: ["Generative Video Pipeline", "DaVinci Resolve", "Logic Pro"],
   },
   {
     slug: "the-leopard-king",
     title: "The Leopard King",
-    subtitle: "Cinematic Trailer / Music & Culture",
+    subtitle: "THE LEOPARD KING — an original DFRENZY VISUALS AI film trailer in three acts, The Rite, The Becoming and The War, made with Seedance and Suno.",
     category: "Cinematic Trailer",
     year: "2026",
     duration: "2 weeks",
@@ -519,12 +440,17 @@ export const CASE_STUDIES: CaseStudy[] = [
       "Showcased at the studio's cinematic reel",
       "Used as primary reference for music-culture client pitches",
     ],
-    tools: ["Seedance 2.0", "Grok", "Suno", "DaVinci Resolve"],
+    tools: ["Seedance 2.0", "Grok", "Suno", "CapCut"],
+    writtenCaseStudy: [
+      { heading: "Overview", body: "THE LEOPARD KING is an original cinematic AI trailer by DFRENZY VISUALS, moving through a distinct three-act structure while holding high-tension drama through a minimal, architectural score." },
+      { heading: "Creative Approach", body: "The trailer travels through three acts, The Rite, The Becoming and The War, before closing on an emotional Coda. Its visual language draws on African futurism and fluid motion, while the score uses deliberate silence to build tension.", points: ["Seedance 2.0 for high-fidelity character animation", "Grok for act-based storyboarding and conceptual continuity", "An original Suno score built on silence architecture", "Every transition timed to the breaths in the music"] },
+      { heading: "Final Film", body: "Watch THE LEOPARD KING above. It stands as a flagship trailer demonstrating the studio's ability to handle complex narrative structures and custom scores inside a pure AI pipeline." },
+    ],
   },
   {
     slug: "3am-the-hotel-dreams",
     title: "3AM (The Hotel Dreams)",
-    subtitle: "AI Short Film / Festival Entry",
+    subtitle: "3AM (THE HOTEL DREAMS) — an original DFRENZY VISUALS AI short film made for the Suite Dreams GenJam at Machine Cinema's Warsaw Glitch festival.",
     category: "AI Short Film",
     year: "2026",
     duration: "2 weeks",
@@ -557,7 +483,12 @@ export const CASE_STUDIES: CaseStudy[] = [
       "Contest entry for Machine Cinema's Warsaw Glitch festival",
       "Showcases the studio's dreamlike, liminal-space range",
     ],
-    tools: ["Generative Video Pipeline", "Grok", "Seedance", "DaVinci Resolve"],
+    tools: ["Generative Video Pipeline", "Grok", "Seedance", "CapCut"],
+    writtenCaseStudy: [
+      { heading: "Overview", body: "3AM (THE HOTEL DREAMS) is an original AI short film by DFRENZY VISUALS, created for the Suite Dreams GenJam challenge, part of Machine Cinema's Warsaw Glitch festival, and delivered on a contest deadline." },
+      { heading: "Creative Approach", body: "The film is set in a hotel after midnight, where the building itself seems to dream. Corridor light, half-open doors and the quiet logic of sleep turn the hotel into the lead character of a drifting, nocturnal narrative.", points: ["Environment and character generation with continuity locking", "Slow, dream-paced camera moves", "Long holds and soft transitions in the edit", "A soundscape that carries the hotel's presence as much as the picture"] },
+      { heading: "Final Film", body: "Watch 3AM (THE HOTEL DREAMS) above. The film extends the studio's festival portfolio with a purely atmospheric, dream-led piece." },
+    ],
   },
   {
     slug: "the-data-evangelist",
@@ -597,12 +528,17 @@ export const CASE_STUDIES: CaseStudy[] = [
       "Adds a technology-and-leadership themed film to the studio portfolio",
     ],
     tools: ["AI Filmmaking", "Cinematic Visual Storytelling", "Editing & Post-Production"],
+    writtenCaseStudy: [
+      { heading: "Overview", body: "THE DATA EVANGELIST is a cinematic AI film by DFRENZY VISUALS exploring data, leadership and digital transformation through a character-led story built for a premium professional audience." },
+      { heading: "Creative Approach", body: "The film is a cinematic portrait of leadership and technological possibility, told through an executive-led visual narrative and a polished blue-and-gold visual language.", points: ["Contemporary executive environments", "Global connectivity and data-network imagery", "Cool blue tones balanced with warm gold highlights", "Character and visual continuity across the film"] },
+      { heading: "Final Film", body: "Watch THE DATA EVANGELIST above. The film adds a technology-and-leadership story to the DFRENZY VISUALS portfolio and shows the studio's approach to professional AI-assisted storytelling." },
+    ],
   },
 
   {
     slug: "last-call-financial-freedom",
     title: "LAST CALL",
-    subtitle: "Financial Freedom — Cinematic Event Promo · Lagos, Nigeria",
+    subtitle: "LAST CALL — a cinematic AI film promo by DFRENZY VISUALS for a financial-freedom event in Lagos, Nigeria, made for digital audiences.",
     category: "Event Promo",
     year: "2026",
     role: "Creative Direction · AI Cinematic Production · Editing & Post-Production",

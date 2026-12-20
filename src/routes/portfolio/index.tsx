@@ -2,9 +2,6 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { useState } from "react";
 import { Play, X, Filter, ArrowRight } from "lucide-react";
 import tenMinutes from "@/assets/ten-minutes.jpg";
-import film2 from "@/assets/film-2.jpg";
-import film3 from "@/assets/film-3.jpg";
-import film5 from "@/assets/film-5.jpg";
 import { SITE_URL } from "@/lib/site";
 
 export const Route = createFileRoute("/portfolio/")({
@@ -44,7 +41,6 @@ const FILTERS = [
   "AI FILMS",
   "TRAILERS",
   "COMMERCIALS",
-  "MUSIC VISUALS",
   "PROMOS",
   "EVENTS",
   "DOCUMENTARIES",
@@ -128,7 +124,7 @@ const FILMS: Film[] = [
       "A cinematic AI film exploring Edo State's journey, heritage, development and future from 1991 to 2026. Created by Daniel Ebhowe and DFRENZY VISUALS.",
     productionType: "Cinematic AI Film",
     creativeDirection: "History · Cultural Heritage · Development",
-    tools: "Midjourney, Seedance 2.5, Kling AI, Runway, Topaz Video AI, DaVinci Resolve Studio",
+    tools: "Midjourney, Seedance 2.5, Kling AI, Runway, Topaz Video AI, CapCut",
   },
 
   {
@@ -188,7 +184,7 @@ const FILMS: Film[] = [
     productionType: "Brand Film",
     creativeDirection: "Crime-Thriller Cold Open",
     client: "DFRENZY VISUALS",
-    tools: "Seedance, Higgsfield Cinema Studio, DaVinci Resolve",
+    tools: "Seedance, Higgsfield Cinema Studio, CapCut",
   },
   {
     id: "the-data-evangelist",
@@ -232,7 +228,7 @@ const FILMS: Film[] = [
       "A cinematic AI-generated trailer built across a three-act structure — The Rite, The Becoming, The War — plus a closing Coda. Produced using Seedance 2.0 animation, with a Suno original score.",
     productionType: "AI Cinematic Trailer",
     creativeDirection: "Music & Culture / Cinematic Epic",
-    tools: "Seedance 2.0, Grok, Suno, DaVinci Resolve",
+    tools: "Seedance 2.0, Grok, Suno, CapCut",
   },
   {
     id: "unbliss",
@@ -246,7 +242,7 @@ const FILMS: Film[] = [
       "A poetic cinematic trailer charting a love story told through unseen witnesses — moody, atmospheric, and emotionally precise.",
     productionType: "AI-Assisted Cinematic Trailer",
     creativeDirection: "Editorial / Romantic Drama",
-    tools: "AI Generative Pipeline, DaVinci Resolve, Logic Pro",
+    tools: "AI Generative Pipeline, CapCut, Logic Pro",
   },
   {
     id: "1",
@@ -263,30 +259,6 @@ const FILMS: Film[] = [
     tools: "Generative Video, Premiere Pro, Cinema 4D",
   },
   {
-    id: "2",
-    slug: "unbreakable",
-    title: "UNBREAKABLE",
-    subtitle: "MUSIC VISUAL",
-    category: "MUSIC VISUALS",
-    image: film2,
-    description:
-      "Rhythm-driven music film with high-contrast visual identity and bold choreography of light.",
-    productionType: "Music Visual",
-    creativeDirection: "Bold / Editorial",
-  },
-  {
-    id: "3",
-    slug: "the-last-signal",
-    title: "THE LAST SIGNAL",
-    subtitle: "SHORT FILM",
-    category: "AI FILMS",
-    image: film3,
-    description:
-      "A near-future short film about the last broadcast leaving Earth and the people who hear it.",
-    productionType: "AI Short Film",
-    creativeDirection: "Speculative Drama",
-  },
-  {
     id: "4",
     slug: "future-unleashed",
     title: "FUTURE UNLEASHED",
@@ -298,18 +270,6 @@ const FILMS: Film[] = [
       "Launch promo built to position a brand as the next category leader — kinetic, confident, future-facing.",
     productionType: "Commercial",
     creativeDirection: "Kinetic / Modernist",
-  },
-  {
-    id: "5",
-    slug: "echoes-of-tomorrow",
-    title: "ECHOES OF TOMORROW",
-    subtitle: "AI FILM",
-    category: "AI FILMS",
-    image: film5,
-    description:
-      "An atmospheric AI film about memory, machines, and the future we leave for others.",
-    productionType: "AI Short Film",
-    creativeDirection: "Atmospheric / Contemplative",
   },
   {
     id: "6",
@@ -351,7 +311,7 @@ const FILMS: Film[] = [
       "A contest entry created for the Suite Dreams GenJam challenge, part of Machine Cinema's Warsaw Glitch festival. A late-night, dreamlike hotel narrative built entirely with an AI production pipeline.",
     productionType: "AI Short Film",
     creativeDirection: "Dreamlike / Liminal Narrative",
-    tools: "Generative Video Pipeline, Grok, Seedance, DaVinci Resolve",
+    tools: "Generative Video Pipeline, Grok, Seedance, CapCut",
   },
   {
     id: "9",
