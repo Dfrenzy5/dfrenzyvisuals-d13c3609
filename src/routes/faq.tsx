@@ -16,7 +16,7 @@ const FAQ_DATA = [
   },
   {
     q: "How much does AI video production cost in Nigeria?",
-    a: "Pricing depends on scope, runtime and complexity. Event and social promos start from ₦1,000,000 ($750), brand commercials from ₦2,750,000 ($2,000), and narrative films and series pilots from ₦3,500,000 ($2,500). Long-form episodes and studio productions are quoted individually. See our pricing page or contact us for a custom quote.",
+    a: "Pricing depends on scope, runtime and complexity. For Nigerian clients, event and social promos start from ₦180,000, brand commercials from ₦300,000, and short films from ₦450,000. For international and enterprise clients, production starts from $750. Long-form episodes and studio productions are quoted individually. See our pricing page or contact us for a custom quote.",
   },
   {
     q: "Can DFrenzy Visuals produce a full drama series or short film using AI?",

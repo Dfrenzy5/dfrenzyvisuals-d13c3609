@@ -11,7 +11,7 @@ export const Route = createFileRoute("/pricing")({
       {
         name: "description",
         content:
-          "Production levels for cinematic AI film: Event & Social Promo, Brand Commercial, Narrative Film & Series Pilot, Long-Form & Episodic, and Studio Production. From $750 — custom quotes for larger projects.",
+          "AI video pricing in Nigeria and worldwide. Promos from ₦180,000, brand commercials from ₦300,000, short films from ₦450,000 — plus international and enterprise production from $750.",
       },
       { property: "og:title", content: "Pricing — Cinematic AI Production | DFRENZY VISUALS" },
       {
@@ -45,13 +45,45 @@ type Tier = {
   cta: string;
 };
 
+type NairaService = { name: string; Icon: typeof Film; levels: { level: string; price: string; scope: string; popular?: boolean }[] };
+
+const nairaServices: NairaService[] = [
+  {
+    name: "EVENT, CHURCH & SOCIAL PROMO",
+    Icon: Sparkles,
+    levels: [
+      { level: "STARTER", price: "₦180,000", scope: "Up to 30 seconds · 6 shots · music · 1 revision round" },
+      { level: "STANDARD", price: "₦350,000", scope: "Up to 60 seconds · 10 shots · voiceover · sound design · 2 revision rounds", popular: true },
+      { level: "PREMIUM", price: "₦750,000", scope: "Up to 90 seconds · custom characters · voiceover · 3 social cutdowns · 2 revision rounds" },
+    ],
+  },
+  {
+    name: "BRAND & PRODUCT COMMERCIAL",
+    Icon: Clapperboard,
+    levels: [
+      { level: "STARTER", price: "₦300,000", scope: "30 seconds · 1 format · music · 1 revision round" },
+      { level: "STANDARD", price: "₦650,000", scope: "30–60 seconds · 3 formats · voiceover · commercial usage rights · 2 revision rounds", popular: true },
+      { level: "PREMIUM", price: "From ₦1,500,000", scope: "Campaign-grade commercial · 4K master · social cutdowns · 2 revision rounds" },
+    ],
+  },
+  {
+    name: "SHORT FILM & STORY VIDEO",
+    Icon: Film,
+    levels: [
+      { level: "STARTER", price: "₦450,000", scope: "Up to 60 seconds · 1–2 characters · 1 revision round" },
+      { level: "STANDARD", price: "₦900,000", scope: "Up to 2 minutes · dialogue · captions · 2 revision rounds", popular: true },
+      { level: "PREMIUM", price: "From ₦2,000,000", scope: "Longer runtime · multiple locations · VFX · 4K master · 2 revision rounds" },
+    ],
+  },
+];
+
 const tiers: Tier[] = [
   {
     num: "01",
     name: "EVENT & SOCIAL PROMO",
     Icon: Sparkles,
     price: "From $750",
-    intl: "Naira: from ₦1,000,000",
+    intl: "International & enterprise clients",
     description:
       "Premium cinematic promos for events, launches and social campaigns — music-led, fast-turnaround and built to stop the scroll.",
     includesLabel: "INCLUDES",
@@ -75,7 +107,7 @@ const tiers: Tier[] = [
     name: "BRAND COMMERCIAL",
     Icon: Clapperboard,
     price: "From $2,000",
-    intl: "Naira: from ₦2,750,000",
+    intl: "International & enterprise clients",
     badge: "MOST POPULAR",
     description: "Our signature production for brands that want advertising that feels like cinema.",
     includesLabel: "INCLUDES",
@@ -110,7 +142,7 @@ const tiers: Tier[] = [
     name: "NARRATIVE FILM & SERIES PILOT",
     Icon: Film,
     price: "From $2,500",
-    intl: "Naira: from ₦3,500,000",
+    intl: "International & enterprise clients",
     description:
       "For stories that need characters, dialogue and continuity — short films, series pilots and proofs of concept built to be reused across future episodes.",
     includesLabel: "INCLUDES",
@@ -342,15 +374,80 @@ function PricingPage() {
                 bring your idea to life.
               </p>
               <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
-                Prices are shown in US dollars with Naira equivalents. Choose a production level below, or request a custom quote for larger projects.
+                Nigerian clients: see our Naira rates first. International and enterprise clients: our USD production levels follow below.
               </p>
             </div>
           </Reveal>
         </Container>
       </Section>
 
+      {/* Naira rates */}
+      <Section id="naira">
+        <Container>
+          <Reveal>
+            <div className="max-w-3xl">
+              <p className="font-display text-[11px] tracking-[0.5em] text-neon-bright">NIGERIA · NAIRA RATES</p>
+              <h2 className="mt-3 font-display text-2xl font-black tracking-[0.15em] text-foreground sm:text-3xl">
+                CINEMATIC AI VIDEO FOR NIGERIAN BUSINESSES
+              </h2>
+              <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
+                Three levels for every budget. Same cinematic quality at every level. What changes is the length, number of shots and extras included.
+              </p>
+            </div>
+          </Reveal>
+          <div className="mt-10 flex flex-col gap-8">
+            {nairaServices.map((svc, si) => (
+              <Reveal key={svc.name} delay={si * 80}>
+                <div className="rounded-2xl border border-neon/20 glass-panel p-6 md:p-8">
+                  <div className="flex items-center gap-3">
+                    <svc.Icon className="h-5 w-5 text-neon-bright" strokeWidth={1.5} />
+                    <h3 className="font-display text-base font-black tracking-[0.2em] text-foreground sm:text-lg">{svc.name}</h3>
+                  </div>
+                  <div className="mt-6 grid grid-cols-1 gap-4 md:grid-cols-3">
+                    {svc.levels.map((lv) => (
+                      <div
+                        key={lv.level}
+                        className={`relative flex flex-col rounded-xl border p-5 ${lv.popular ? "border-neon bg-neon/5 neon-glow" : "border-neon/20 bg-background/40"}`}
+                      >
+                        {lv.popular && (
+                          <span className="absolute -top-2.5 left-5 rounded-full border border-neon bg-background px-3 py-0.5 font-display text-[9px] font-bold tracking-[0.3em] text-neon-bright">
+                            MOST POPULAR
+                          </span>
+                        )}
+                        <div className="font-display text-[10px] tracking-[0.4em] text-muted-foreground">{lv.level}</div>
+                        <div className="mt-2 font-display text-2xl font-black tracking-tight text-foreground">{lv.price}</div>
+                        <p className="mt-3 text-sm leading-relaxed text-foreground/80">{lv.scope}</p>
+                      </div>
+                    ))}
+                  </div>
+                </div>
+              </Reveal>
+            ))}
+          </div>
+          <Reveal>
+            <div className="mt-8 grid grid-cols-1 gap-4 rounded-2xl border border-neon/15 bg-background/40 p-6 text-sm leading-relaxed text-foreground/75 md:grid-cols-3">
+              <p><span className="font-display text-[10px] tracking-[0.3em] text-neon-bright">STARTER</span><br />Fixed scope, paid 100% upfront. Limited to 4 projects per month.</p>
+              <p><span className="font-display text-[10px] tracking-[0.3em] text-neon-bright">STANDARD & PREMIUM</span><br />60% deposit to begin, 40% on approval of the final cut.</p>
+              <p><span className="font-display text-[10px] tracking-[0.3em] text-neon-bright">BIGGER PROJECTS</span><br />Series, long-form and corporate productions are quoted individually.</p>
+            </div>
+          </Reveal>
+        </Container>
+      </Section>
+
       {/* Tiers */}
-      <Section>
+      <Section id="international">
+        <Container>
+          <Reveal>
+            <div className="mb-10 max-w-3xl">
+              <p className="font-display text-[11px] tracking-[0.5em] text-neon-bright">INTERNATIONAL & ENTERPRISE · USD</p>
+              <h2 className="mt-3 font-display text-2xl font-black tracking-[0.15em] text-foreground sm:text-3xl">
+                PRODUCTION LEVELS FOR GLOBAL BRANDS
+              </h2>
+            </div>
+          </Reveal>
+        </Container>
+      </Section>
+      <Section className="pt-0">
         <Container>
           <div className="grid grid-cols-1 gap-8 lg:grid-cols-2">
             {tiers.map((t, i) => (
@@ -371,7 +468,7 @@ function PricingPage() {
                 OPTIONAL PRODUCTION ADD-ONS
               </h2>
               <p className="mt-3 text-sm text-muted-foreground">
-                Need more from your production? Naira equivalents are available on request.
+                Need more from your production? Naira prices for add-ons are available on request.
               </p>
             </div>
           </Reveal>
