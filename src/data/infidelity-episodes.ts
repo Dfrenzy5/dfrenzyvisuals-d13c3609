@@ -53,6 +53,30 @@ export const INFIDELITY_EPISODES: InfidelityEpisode[] = [
     dateLabel: "11 January 2027",
     dayDateLabel: "Monday, 11 January 2027",
   },
+  {
+    number: 5,
+    title: "What She Lets You See",
+    youtubeId: "rwE4WNZr4dM",
+    premiereAt: "2027-01-18T19:00:00+01:00",
+    dateLabel: "18 January 2027",
+    dayDateLabel: "Monday, 18 January 2027",
+  },
+  {
+    number: 6,
+    title: "The Promise She Couldn’t Keep",
+    youtubeId: "2CZkRp1os8k",
+    premiereAt: "2027-01-25T19:00:00+01:00",
+    dateLabel: "25 January 2027",
+    dayDateLabel: "Monday, 25 January 2027",
+  },
+  {
+    number: 7,
+    title: "Smarter Than Destiny",
+    youtubeId: "6UCgstXu5Bw",
+    premiereAt: "2027-02-01T19:00:00+01:00",
+    dateLabel: "1 February 2027",
+    dayDateLabel: "Monday, 1 February 2027",
+  },
 ];
 
 /** True once the episode's premiere time has passed. `now` is null before the page has loaded in the browser. */

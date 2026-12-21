@@ -60,7 +60,7 @@ const FILMS: Film[] = [
     category: "AI FILMS",
     image: "https://img.youtube.com/vi/mPxBxm_r2uU/maxresdefault.jpg",
     youtube: "https://youtu.be/xf3_syhqi00",
-    description: "An eight-episode cinematic drama series produced by DFRENZY VISUALS for VickiVon TV. Episode 1 premieres on 21 December 2026, followed by Episode 2 on 28 December, Episode 3 on 4 January and Episode 4 on 11 January.",
+    description: "An eight-episode cinematic drama series produced by DFRENZY VISUALS for VickiVon TV. Episode 1 premieres on 21 December 2026, followed by Episode 2 on 28 December, Episode 3 on 4 January, Episode 4 on 11 January, Episode 5 on 18 January, Episode 6 on 25 January and Episode 7 on 1 February.",
     productionType: "8-Episode Cinematic Drama Series",
     creativeDirection: "Episodic Drama · Character & Story Continuity",
     client: "VickiVon TV",
