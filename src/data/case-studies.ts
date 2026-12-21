@@ -29,7 +29,7 @@ export const CASE_STUDIES: CaseStudy[] = [
   {
     slug: "infidelity-unlimited",
     title: "INFIDELITY UNLIMITED",
-    subtitle: "Official trailer and premiere schedule for the eight-episode cinematic drama series. Episode 1 premieres on 21 December 2026.",
+    subtitle: "INFIDELITY UNLIMITED — an eight-episode AI film drama series by VickiVon, produced by DFRENZY VISUALS. New episodes every Monday at 7 PM WAT.",
     category: "Drama Series",
     client: "VickiVon TV",
     year: "2026",

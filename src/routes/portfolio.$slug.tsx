@@ -179,7 +179,7 @@ function CaseStudyPage() {
       </header>
 
       {/* Official trailer */}
-      <div className="mt-10 mb-4">        <p className="font-display text-[10px] tracking-[0.5em] text-neon-bright">WATCH THE OFFICIAL TRAILER</p>
+      <div className="mt-10 mb-4">        <p className="font-display text-[10px] tracking-[0.5em] text-neon-bright">{study.slug === "infidelity-unlimited" || /trailer/i.test(study.category) ? "WATCH THE OFFICIAL TRAILER" : "WATCH THE FILM"}</p>
       </div>
       <div className="relative overflow-hidden rounded-3xl border border-neon/30 glass-panel">
         <div className="relative aspect-video">
