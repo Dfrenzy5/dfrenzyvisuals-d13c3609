@@ -359,7 +359,12 @@ function InfidelityEpisodeSections() {
                 EPISODE {n} — {live ? "NOW STREAMING" : "PREMIERE"}
               </h2>
               <p className="mt-1 font-display text-xs tracking-[0.2em] text-muted-foreground">{ep.title.toUpperCase()}</p>
-              <p className="mt-2 text-sm text-muted-foreground">
+              {ep.synopsis?.map((para, i) => (
+                <p key={i} className={`mt-3 max-w-3xl text-sm leading-relaxed sm:text-base ${i === 0 ? "text-foreground/90" : "text-muted-foreground"}`}>
+                  {para}
+                </p>
+              ))}
+              <p className="mt-3 text-sm text-muted-foreground">
                 {live
                   ? `Episode ${n} of INFIDELITY UNLIMITED premiered on VickiVon TV on ${ep.dayDateLabel}. Watch it here or open it directly on YouTube.`
                   : `Episode ${n} of INFIDELITY UNLIMITED premieres on VickiVon TV on ${ep.dayDateLabel} at 7:00 PM (WAT). Watch the premiere here or open it directly on YouTube.`}
