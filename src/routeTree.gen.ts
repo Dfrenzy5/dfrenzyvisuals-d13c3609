@@ -30,6 +30,7 @@ import { Route as JournalHowToCreateConsistentCharactersAiFilmmakingRouteImport 
 import { Route as JournalINeedAVeryGoodAiFilmmakerRouteImport } from './routes/journal/i-need-a-very-good-ai-filmmaker'
 import { Route as JournalInfidelityUnlimitedEpisode2PremiereRouteImport } from './routes/journal/infidelity-unlimited-episode-2-premiere'
 import { Route as JournalKling4AiFilmmakingFutureRouteImport } from './routes/journal/kling-4-ai-filmmaking-future'
+import { Route as JournalShowWorkingsGaiseBabaAiMusicVideoKailonRouteImport } from './routes/journal/show-workings-gaise-baba-ai-music-video-kailon'
 import { Route as PortfolioIndexRouteImport } from './routes/portfolio/index'
 import { Route as PortfolioSlugRouteImport } from './routes/portfolio.$slug'
 import { Route as ApiPublicBlueprintDownloadRouteImport } from './routes/api/public/blueprint/download'
@@ -148,6 +149,12 @@ const JournalKling4AiFilmmakingFutureRoute =
     path: '/kling-4-ai-filmmaking-future',
     getParentRoute: () => JournalRoute,
   } as any)
+const JournalShowWorkingsGaiseBabaAiMusicVideoKailonRoute =
+  JournalShowWorkingsGaiseBabaAiMusicVideoKailonRouteImport.update({
+    id: '/show-workings-gaise-baba-ai-music-video-kailon',
+    path: '/show-workings-gaise-baba-ai-music-video-kailon',
+    getParentRoute: () => JournalRoute,
+  } as any)
 const PortfolioIndexRoute = PortfolioIndexRouteImport.update({
   id: '/',
   path: '/',
@@ -186,6 +193,7 @@ export interface FileRoutesByFullPath {
   '/journal/i-need-a-very-good-ai-filmmaker': typeof JournalINeedAVeryGoodAiFilmmakerRoute
   '/journal/infidelity-unlimited-episode-2-premiere': typeof JournalInfidelityUnlimitedEpisode2PremiereRoute
   '/journal/kling-4-ai-filmmaking-future': typeof JournalKling4AiFilmmakingFutureRoute
+  '/journal/show-workings-gaise-baba-ai-music-video-kailon': typeof JournalShowWorkingsGaiseBabaAiMusicVideoKailonRoute
   '/portfolio/$slug': typeof PortfolioSlugRoute
   '/journal/': typeof JournalIndexRoute
   '/portfolio/': typeof PortfolioIndexRoute
@@ -210,6 +218,7 @@ export interface FileRoutesByTo {
   '/journal/i-need-a-very-good-ai-filmmaker': typeof JournalINeedAVeryGoodAiFilmmakerRoute
   '/journal/infidelity-unlimited-episode-2-premiere': typeof JournalInfidelityUnlimitedEpisode2PremiereRoute
   '/journal/kling-4-ai-filmmaking-future': typeof JournalKling4AiFilmmakingFutureRoute
+  '/journal/show-workings-gaise-baba-ai-music-video-kailon': typeof JournalShowWorkingsGaiseBabaAiMusicVideoKailonRoute
   '/portfolio/$slug': typeof PortfolioSlugRoute
   '/journal': typeof JournalIndexRoute
   '/portfolio': typeof PortfolioIndexRoute
@@ -237,6 +246,7 @@ export interface FileRoutesById {
   '/journal/i-need-a-very-good-ai-filmmaker': typeof JournalINeedAVeryGoodAiFilmmakerRoute
   '/journal/infidelity-unlimited-episode-2-premiere': typeof JournalInfidelityUnlimitedEpisode2PremiereRoute
   '/journal/kling-4-ai-filmmaking-future': typeof JournalKling4AiFilmmakingFutureRoute
+  '/journal/show-workings-gaise-baba-ai-music-video-kailon': typeof JournalShowWorkingsGaiseBabaAiMusicVideoKailonRoute
   '/portfolio/$slug': typeof PortfolioSlugRoute
   '/journal/': typeof JournalIndexRoute
   '/portfolio/': typeof PortfolioIndexRoute
@@ -265,6 +275,7 @@ export interface FileRouteTypes {
     | '/journal/i-need-a-very-good-ai-filmmaker'
     | '/journal/infidelity-unlimited-episode-2-premiere'
     | '/journal/kling-4-ai-filmmaking-future'
+    | '/journal/show-workings-gaise-baba-ai-music-video-kailon'
     | '/portfolio/$slug'
     | '/journal/'
     | '/portfolio/'
@@ -289,6 +300,7 @@ export interface FileRouteTypes {
     | '/journal/i-need-a-very-good-ai-filmmaker'
     | '/journal/infidelity-unlimited-episode-2-premiere'
     | '/journal/kling-4-ai-filmmaking-future'
+    | '/journal/show-workings-gaise-baba-ai-music-video-kailon'
     | '/portfolio/$slug'
     | '/journal'
     | '/portfolio'
@@ -315,6 +327,7 @@ export interface FileRouteTypes {
     | '/journal/i-need-a-very-good-ai-filmmaker'
     | '/journal/infidelity-unlimited-episode-2-premiere'
     | '/journal/kling-4-ai-filmmaking-future'
+    | '/journal/show-workings-gaise-baba-ai-music-video-kailon'
     | '/portfolio/$slug'
     | '/journal/'
     | '/portfolio/'
@@ -485,6 +498,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof JournalKling4AiFilmmakingFutureRouteImport
       parentRoute: typeof JournalRoute
     }
+    '/journal/show-workings-gaise-baba-ai-music-video-kailon': {
+      id: '/journal/show-workings-gaise-baba-ai-music-video-kailon'
+      path: '/show-workings-gaise-baba-ai-music-video-kailon'
+      fullPath: '/journal/show-workings-gaise-baba-ai-music-video-kailon'
+      preLoaderRoute: typeof JournalShowWorkingsGaiseBabaAiMusicVideoKailonRouteImport
+      parentRoute: typeof JournalRoute
+    }
     '/portfolio/': {
       id: '/portfolio/'
       path: '/'
@@ -519,6 +539,7 @@ interface JournalRouteChildren {
   JournalINeedAVeryGoodAiFilmmakerRoute: typeof JournalINeedAVeryGoodAiFilmmakerRoute
   JournalInfidelityUnlimitedEpisode2PremiereRoute: typeof JournalInfidelityUnlimitedEpisode2PremiereRoute
   JournalKling4AiFilmmakingFutureRoute: typeof JournalKling4AiFilmmakingFutureRoute
+  JournalShowWorkingsGaiseBabaAiMusicVideoKailonRoute: typeof JournalShowWorkingsGaiseBabaAiMusicVideoKailonRoute
   JournalIndexRoute: typeof JournalIndexRoute
 }
 
@@ -537,6 +558,8 @@ const JournalRouteChildren: JournalRouteChildren = {
   JournalInfidelityUnlimitedEpisode2PremiereRoute:
     JournalInfidelityUnlimitedEpisode2PremiereRoute,
   JournalKling4AiFilmmakingFutureRoute: JournalKling4AiFilmmakingFutureRoute,
+  JournalShowWorkingsGaiseBabaAiMusicVideoKailonRoute:
+    JournalShowWorkingsGaiseBabaAiMusicVideoKailonRoute,
   JournalIndexRoute: JournalIndexRoute,
 }
 

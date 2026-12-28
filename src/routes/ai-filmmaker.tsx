@@ -317,6 +317,14 @@ function AiFilmmakerPage()
               VIEW ALL WORK
             </Link>
           </div>
+          <div className="mt-6 text-center">
+            <Link
+              to="/journal/show-workings-gaise-baba-ai-music-video-kailon"
+              className="text-xs text-muted-foreground underline decoration-white/20 underline-offset-4 transition-colors hover:text-neon-bright"
+            >
+              Filmmaker feature: Kailon and the AI music video for Show Workings
+            </Link>
+          </div>
         </Container>
       </section>
 

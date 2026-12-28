@@ -24,6 +24,15 @@ export interface JournalEntry {
 
 export const JOURNAL_ENTRIES: JournalEntry[] = [
   {
+    id: "show-workings-gaise-baba-ai-music-video-kailon",
+    date: "2026-12-28",
+    category: "Article",
+    title: 'Inside "Show Workings": The AI Music Video Directed by Kailon',
+    description: "Real performances, AI-generated visuals: how Kailon directed the Show Workings music video for Gaise Baba and Greatman Takit.",
+    status: "Live",
+    to: { label: "Read Article", route: "/journal/show-workings-gaise-baba-ai-music-video-kailon" },
+  },
+  {
     id: "infidelity-unlimited-episode-2-premiere",
     date: "2026-12-28",
     category: "Press Release",
