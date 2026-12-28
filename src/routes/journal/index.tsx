@@ -33,7 +33,7 @@ export const Route = createFileRoute("/journal/")({
 // To add an entry: append an object to JOURNAL_ENTRIES below.
 // ─────────────────────────────────────────────────────────────────────────────
 
-const FILTERS = ["All", "Articles", "Portfolio", "Events & Festivals"] as const;
+const FILTERS = ["All", "Press Releases", "Articles", "Portfolio", "Events & Festivals"] as const;
 
 const STATUS_STYLES: Record<JournalStatus, string> = {
   "In Production": "border-neon/50 bg-neon/10 text-neon-bright",
@@ -117,7 +117,9 @@ function JournalPage() {
             ? e.category === "Event"
             : filter === "Articles"
               ? e.category === "Article"
-              : e.category === "Portfolio",
+              : filter === "Press Releases"
+                ? e.category === "Press Release"
+                : e.category === "Portfolio",
         );
 
   return (

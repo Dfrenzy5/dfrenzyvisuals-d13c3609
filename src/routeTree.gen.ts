@@ -28,6 +28,7 @@ import { Route as JournalHiggsfield1000000TalentContestRouteImport } from './rou
 import { Route as JournalHowMuchDoAiFilmmakersEarn2026RouteImport } from './routes/journal/how-much-do-ai-filmmakers-earn-2026'
 import { Route as JournalHowToCreateConsistentCharactersAiFilmmakingRouteImport } from './routes/journal/how-to-create-consistent-characters-ai-filmmaking'
 import { Route as JournalINeedAVeryGoodAiFilmmakerRouteImport } from './routes/journal/i-need-a-very-good-ai-filmmaker'
+import { Route as JournalInfidelityUnlimitedEpisode2PremiereRouteImport } from './routes/journal/infidelity-unlimited-episode-2-premiere'
 import { Route as JournalKling4AiFilmmakingFutureRouteImport } from './routes/journal/kling-4-ai-filmmaking-future'
 import { Route as PortfolioIndexRouteImport } from './routes/portfolio/index'
 import { Route as PortfolioSlugRouteImport } from './routes/portfolio.$slug'
@@ -135,6 +136,12 @@ const JournalINeedAVeryGoodAiFilmmakerRoute =
     path: '/i-need-a-very-good-ai-filmmaker',
     getParentRoute: () => JournalRoute,
   } as any)
+const JournalInfidelityUnlimitedEpisode2PremiereRoute =
+  JournalInfidelityUnlimitedEpisode2PremiereRouteImport.update({
+    id: '/infidelity-unlimited-episode-2-premiere',
+    path: '/infidelity-unlimited-episode-2-premiere',
+    getParentRoute: () => JournalRoute,
+  } as any)
 const JournalKling4AiFilmmakingFutureRoute =
   JournalKling4AiFilmmakingFutureRouteImport.update({
     id: '/kling-4-ai-filmmaking-future',
@@ -177,6 +184,7 @@ export interface FileRoutesByFullPath {
   '/journal/how-much-do-ai-filmmakers-earn-2026': typeof JournalHowMuchDoAiFilmmakersEarn2026Route
   '/journal/how-to-create-consistent-characters-ai-filmmaking': typeof JournalHowToCreateConsistentCharactersAiFilmmakingRoute
   '/journal/i-need-a-very-good-ai-filmmaker': typeof JournalINeedAVeryGoodAiFilmmakerRoute
+  '/journal/infidelity-unlimited-episode-2-premiere': typeof JournalInfidelityUnlimitedEpisode2PremiereRoute
   '/journal/kling-4-ai-filmmaking-future': typeof JournalKling4AiFilmmakingFutureRoute
   '/portfolio/$slug': typeof PortfolioSlugRoute
   '/journal/': typeof JournalIndexRoute
@@ -200,6 +208,7 @@ export interface FileRoutesByTo {
   '/journal/how-much-do-ai-filmmakers-earn-2026': typeof JournalHowMuchDoAiFilmmakersEarn2026Route
   '/journal/how-to-create-consistent-characters-ai-filmmaking': typeof JournalHowToCreateConsistentCharactersAiFilmmakingRoute
   '/journal/i-need-a-very-good-ai-filmmaker': typeof JournalINeedAVeryGoodAiFilmmakerRoute
+  '/journal/infidelity-unlimited-episode-2-premiere': typeof JournalInfidelityUnlimitedEpisode2PremiereRoute
   '/journal/kling-4-ai-filmmaking-future': typeof JournalKling4AiFilmmakingFutureRoute
   '/portfolio/$slug': typeof PortfolioSlugRoute
   '/journal': typeof JournalIndexRoute
@@ -226,6 +235,7 @@ export interface FileRoutesById {
   '/journal/how-much-do-ai-filmmakers-earn-2026': typeof JournalHowMuchDoAiFilmmakersEarn2026Route
   '/journal/how-to-create-consistent-characters-ai-filmmaking': typeof JournalHowToCreateConsistentCharactersAiFilmmakingRoute
   '/journal/i-need-a-very-good-ai-filmmaker': typeof JournalINeedAVeryGoodAiFilmmakerRoute
+  '/journal/infidelity-unlimited-episode-2-premiere': typeof JournalInfidelityUnlimitedEpisode2PremiereRoute
   '/journal/kling-4-ai-filmmaking-future': typeof JournalKling4AiFilmmakingFutureRoute
   '/portfolio/$slug': typeof PortfolioSlugRoute
   '/journal/': typeof JournalIndexRoute
@@ -253,6 +263,7 @@ export interface FileRouteTypes {
     | '/journal/how-much-do-ai-filmmakers-earn-2026'
     | '/journal/how-to-create-consistent-characters-ai-filmmaking'
     | '/journal/i-need-a-very-good-ai-filmmaker'
+    | '/journal/infidelity-unlimited-episode-2-premiere'
     | '/journal/kling-4-ai-filmmaking-future'
     | '/portfolio/$slug'
     | '/journal/'
@@ -276,6 +287,7 @@ export interface FileRouteTypes {
     | '/journal/how-much-do-ai-filmmakers-earn-2026'
     | '/journal/how-to-create-consistent-characters-ai-filmmaking'
     | '/journal/i-need-a-very-good-ai-filmmaker'
+    | '/journal/infidelity-unlimited-episode-2-premiere'
     | '/journal/kling-4-ai-filmmaking-future'
     | '/portfolio/$slug'
     | '/journal'
@@ -301,6 +313,7 @@ export interface FileRouteTypes {
     | '/journal/how-much-do-ai-filmmakers-earn-2026'
     | '/journal/how-to-create-consistent-characters-ai-filmmaking'
     | '/journal/i-need-a-very-good-ai-filmmaker'
+    | '/journal/infidelity-unlimited-episode-2-premiere'
     | '/journal/kling-4-ai-filmmaking-future'
     | '/portfolio/$slug'
     | '/journal/'
@@ -458,6 +471,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof JournalINeedAVeryGoodAiFilmmakerRouteImport
       parentRoute: typeof JournalRoute
     }
+    '/journal/infidelity-unlimited-episode-2-premiere': {
+      id: '/journal/infidelity-unlimited-episode-2-premiere'
+      path: '/infidelity-unlimited-episode-2-premiere'
+      fullPath: '/journal/infidelity-unlimited-episode-2-premiere'
+      preLoaderRoute: typeof JournalInfidelityUnlimitedEpisode2PremiereRouteImport
+      parentRoute: typeof JournalRoute
+    }
     '/journal/kling-4-ai-filmmaking-future': {
       id: '/journal/kling-4-ai-filmmaking-future'
       path: '/kling-4-ai-filmmaking-future'
@@ -497,6 +517,7 @@ interface JournalRouteChildren {
   JournalHowMuchDoAiFilmmakersEarn2026Route: typeof JournalHowMuchDoAiFilmmakersEarn2026Route
   JournalHowToCreateConsistentCharactersAiFilmmakingRoute: typeof JournalHowToCreateConsistentCharactersAiFilmmakingRoute
   JournalINeedAVeryGoodAiFilmmakerRoute: typeof JournalINeedAVeryGoodAiFilmmakerRoute
+  JournalInfidelityUnlimitedEpisode2PremiereRoute: typeof JournalInfidelityUnlimitedEpisode2PremiereRoute
   JournalKling4AiFilmmakingFutureRoute: typeof JournalKling4AiFilmmakingFutureRoute
   JournalIndexRoute: typeof JournalIndexRoute
 }
@@ -513,6 +534,8 @@ const JournalRouteChildren: JournalRouteChildren = {
   JournalHowToCreateConsistentCharactersAiFilmmakingRoute:
     JournalHowToCreateConsistentCharactersAiFilmmakingRoute,
   JournalINeedAVeryGoodAiFilmmakerRoute: JournalINeedAVeryGoodAiFilmmakerRoute,
+  JournalInfidelityUnlimitedEpisode2PremiereRoute:
+    JournalInfidelityUnlimitedEpisode2PremiereRoute,
   JournalKling4AiFilmmakingFutureRoute: JournalKling4AiFilmmakingFutureRoute,
   JournalIndexRoute: JournalIndexRoute,
 }

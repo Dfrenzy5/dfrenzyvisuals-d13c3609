@@ -1,4 +1,4 @@
-export type JournalCategory = "Portfolio" | "Event" | "Article";
+export type JournalCategory = "Portfolio" | "Event" | "Article" | "Press Release";
 
 export type JournalStatus =
   | "In Production"
@@ -23,6 +23,15 @@ export interface JournalEntry {
 }
 
 export const JOURNAL_ENTRIES: JournalEntry[] = [
+  {
+    id: "infidelity-unlimited-episode-2-premiere",
+    date: "2026-12-28",
+    category: "Press Release",
+    title: "Infidelity Unlimited Episode 2, \"The Price of Betrayal\", Premieres Tonight at 7PM on VicKiVonTv",
+    description: "DFRENZY VISUALS and 81-year-old writer VickiVon continue their AI-produced Nigerian family drama with a second episode in which one opened door changes everything.",
+    status: "Live",
+    to: { label: "Read Press Release", route: "/journal/infidelity-unlimited-episode-2-premiere" },
+  },
   {
     id: "higgsfield-1000000-talent-contest",
     date: "2026-11-21",
