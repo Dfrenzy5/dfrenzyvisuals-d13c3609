@@ -190,8 +190,8 @@ const tiers: Tier[] = [
       "Short, addictive episodes with a hook at the start and a cliffhanger at the end, built for mobile viewing and vertical drama platforms.",
     includesLabel: "INCLUDES",
     includes: [
-      "Pilot: 3 episodes of up to 90 seconds, from $1,500",
-      "Full series: 30 episodes of up to 90 seconds, from $7,500",
+      "Pilot: 3 episodes of 1–2 minutes, from $1,500",
+      "Full series: from $250 per finished episode, minimum 20 episodes",
       "Vertical 9:16 or widescreen 16:9",
       "Character and location design with client approval",
       "Consistent characters across every episode",
