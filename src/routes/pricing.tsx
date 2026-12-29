@@ -1,10 +1,19 @@
-import { createFileRoute, Link } from "@tanstack/react-router";
+import { createFileRoute, Link, useNavigate } from "@tanstack/react-router";
+import { useEffect, useState } from "react";
 import { Check, Clapperboard, Film, Sparkles, Crown, Plus, Tv } from "lucide-react";
 import { SITE_URL } from "@/lib/site";
 import { Container, Section } from "@/components/ui-studio/Container";
 import { Reveal } from "@/components/ui-studio/Reveal";
 
+type PricingRegion = "ng" | "intl";
+
+const parsePricingRegion = (value: unknown): PricingRegion | undefined =>
+  value === "ng" || value === "intl" ? value : undefined;
+
 export const Route = createFileRoute("/pricing")({
+  validateSearch: (search) => ({
+    region: parsePricingRegion(search["region"]),
+  }),
   head: () => ({
     meta: [
       { title: "Pricing — Cinematic AI Production | DFRENZY VISUALS" },
@@ -17,7 +26,7 @@ export const Route = createFileRoute("/pricing")({
       {
         property: "og:description",
         content:
-          "Choose a production level — Event & Social Promo, Brand Commercial, Narrative Film & Series Pilot, Long-Form & Episodic, or Studio Production — or request a custom quote.",
+          "Choose a production level — Event & Social Promo, Brand Commercial, Narrative Film & Series Pilot, Micro-Drama Series, Long-Form & Episodic, or Studio Production — or request a custom quote.",
       },
       { property: "og:type", content: "website" },
       { property: "og:url", content: `${SITE_URL}/pricing` },
@@ -91,11 +100,12 @@ const tiers: Tier[] = [
       "15–60 second cinematic promo",
       "Creative concept development",
       "AI-generated cinematic visuals",
-      "Up to 8 shots",
+      "Up to 12 shots",
       "Music & full sound design",
       "Brand and event information integration",
+      "Professional voiceover where required",
       "Professional editing & colour grade",
-      "1 revision round",
+      "2 revision rounds",
       "1080p HD delivery in your required aspect ratios",
     ],
     idealLabel: "IDEAL FOR",
@@ -172,12 +182,36 @@ const tiers: Tier[] = [
   },
   {
     num: "04",
+    name: "MICRO-DRAMA SERIES",
+    Icon: Tv,
+    price: "From $1,500",
+    intl: "3-episode pilot",
+    description:
+      "Short, addictive episodes with a hook at the start and a cliffhanger at the end, built for mobile viewing and vertical drama platforms.",
+    includesLabel: "INCLUDES",
+    includes: [
+      "Pilot: 3 episodes of up to 90 seconds, from $1,500",
+      "Full series: 30 episodes of up to 90 seconds, from $7,500",
+      "Vertical 9:16 or widescreen 16:9",
+      "Character and location design with client approval",
+      "Consistent characters across every episode",
+      "Dialogue, sound design and music",
+      "Captions and SRT subtitle files",
+      "2 revision rounds on the pilot, 1 round per batch of episodes on the full series",
+    ],
+    idealLabel: "IDEAL FOR",
+    ideal: ["Drama apps", "YouTube and TikTok series", "Streaming platforms", "Story-led brands"],
+    note: "A paid pilot comes first, so characters, look and pacing are approved before the full series begins. 50% deposit to begin production.",
+    cta: "DISCUSS YOUR SERIES",
+  },
+  {
+    num: "05",
     name: "LONG-FORM & EPISODIC",
     Icon: Tv,
     price: "From $5,000",
     intl: "Naira quotes at the prevailing exchange rate",
     description:
-      "For 30-minute narrative films and episodic series — full-length storytelling built for one-off pilots or ongoing monthly production.",
+      "For 30-minute narrative films and episodic series. The Standard tier keeps the cost per minute low with fewer locations, reusable characters and sets, and simpler, dialogue-led scenes. The Cinematic tier brings the full visual ambition of our short films to long-form.",
     includesLabel: "INCLUDES",
     includes: [
       "One 30-minute episode or standalone film",
@@ -199,7 +233,7 @@ const tiers: Tier[] = [
     cta: "DISCUSS YOUR SERIES",
   },
   {
-    num: "05",
+    num: "06",
     name: "STUDIO PRODUCTION",
     Icon: Crown,
     price: "CUSTOM QUOTE",
@@ -357,6 +391,26 @@ function TierCard({ t }: { t: Tier }) {
 }
 
 function PricingPage() {
+  const { region: urlRegion } = Route.useSearch();
+  const navigate = useNavigate({ from: Route.fullPath });
+  const [detectedRegion, setDetectedRegion] = useState<PricingRegion | null>(null);
+  const region = urlRegion ?? detectedRegion ?? "intl";
+
+  useEffect(() => {
+    if (urlRegion) return;
+
+    const timeZone = Intl.DateTimeFormat().resolvedOptions().timeZone;
+    setDetectedRegion(timeZone === "Africa/Lagos" ? "ng" : null);
+  }, [urlRegion]);
+
+  const selectRegion = (nextRegion: PricingRegion) => {
+    void navigate({
+      to: ".",
+      search: (prev) => ({ ...prev, region: nextRegion }),
+      replace: true,
+    });
+  };
+
   return (
     <div className="pb-10">
       {/* Header */}
@@ -374,15 +428,46 @@ function PricingPage() {
                 bring your idea to life.
               </p>
               <p className="mt-3 text-sm leading-relaxed text-muted-foreground">
-                Nigerian clients: see our Naira rates first. International and enterprise clients: our USD production levels follow below.
+                Choose your region to see the right rates for your project.
               </p>
+              <div
+                className="mx-auto mt-7 flex w-full max-w-md flex-col gap-2 sm:w-auto sm:flex-row"
+                role="group"
+                aria-label="Pricing region"
+              >
+                <button
+                  type="button"
+                  aria-pressed={region === "ng"}
+                  onClick={() => selectRegion("ng")}
+                  className={`rounded-full border px-5 py-3 font-display text-[10px] font-semibold tracking-[0.2em] transition-all focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-neon ${
+                    region === "ng"
+                      ? "border-neon bg-neon/10 text-neon-bright neon-glow"
+                      : "border-neon/30 text-muted-foreground hover:border-neon/70 hover:text-foreground"
+                  }`}
+                >
+                  NIGERIA · ₦
+                </button>
+                <button
+                  type="button"
+                  aria-pressed={region === "intl"}
+                  onClick={() => selectRegion("intl")}
+                  className={`rounded-full border px-5 py-3 font-display text-[10px] font-semibold tracking-[0.2em] transition-all focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-neon ${
+                    region === "intl"
+                      ? "border-neon bg-neon/10 text-neon-bright neon-glow"
+                      : "border-neon/30 text-muted-foreground hover:border-neon/70 hover:text-foreground"
+                  }`}
+                >
+                  INTERNATIONAL · $
+                </button>
+              </div>
             </div>
           </Reveal>
         </Container>
       </Section>
 
       {/* Naira rates */}
-      <Section id="naira">
+      {region === "ng" && (
+        <Section id="naira">
         <Container>
           <Reveal>
             <div className="max-w-3xl">
@@ -432,10 +517,13 @@ function PricingPage() {
             </div>
           </Reveal>
         </Container>
-      </Section>
+        </Section>
+      )}
 
       {/* Tiers */}
-      <Section id="international">
+      {region === "intl" && (
+        <>
+          <Section id="international">
         <Container>
           <Reveal>
             <div className="mb-10 max-w-3xl">
@@ -457,7 +545,9 @@ function PricingPage() {
             ))}
           </div>
         </Container>
-      </Section>
+          </Section>
+        </>
+      )}
 
       {/* Add-ons */}
       <Section>
@@ -540,9 +630,10 @@ function PricingPage() {
                 PAYMENT &amp; TERMS
               </div>
               <p className="mt-3 text-xs leading-relaxed text-foreground/70">
-                A 50–60% deposit begins production; the balance is due on approval of the final cut, before
-                handover of masters and source files. Watermarked previews are shared for review. Quotes are
-                valid for 30 days and exclude applicable taxes.
+                A 50–60% deposit begins production, except Naira Starter packages, which are paid 100% upfront.
+                The balance is due on approval of the final cut, before handover of the final masters. Project
+                and source files are not included and can be quoted separately. Watermarked previews are shared
+                for review. Quotes are valid for 30 days and exclude applicable taxes.
               </p>
             </div>
           </div>
