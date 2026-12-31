@@ -190,8 +190,10 @@ const tiers: Tier[] = [
       "Short, addictive episodes with a hook at the start and a cliffhanger at the end, built for mobile viewing and vertical drama platforms.",
     includesLabel: "INCLUDES",
     includes: [
-      "Pilot: 3 episodes of 1–2 minutes, from $1,500",
-      "Full series: from $250 per finished episode, minimum 20 episodes",
+      "Pilot: 3 episodes of up to 90 seconds each, from $1,500",
+      "Standard series: from $250 per finished episode, up to 90 seconds. Dialogue-led scenes with reusable characters and locations",
+      "Premium series: from $450 per finished episode, up to 90 seconds. Action, multiple locations, richer camera work and 1080p finish",
+      "Minimum order of 20 episodes for a full series",
       "Vertical 9:16 or widescreen 16:9",
       "Character and location design with client approval",
       "Consistent characters across every episode",
@@ -201,7 +203,7 @@ const tiers: Tier[] = [
     ],
     idealLabel: "IDEAL FOR",
     ideal: ["Drama apps", "YouTube and TikTok series", "Streaming platforms", "Story-led brands"],
-    note: "A paid pilot comes first, so characters, look and pacing are approved before the full series begins. 50% deposit to begin production.",
+    note: "A paid pilot comes first, so characters, look and pacing are approved before the full series begins. Episodes longer than 90 seconds are priced by runtime. 50% deposit to begin production.",
     cta: "DISCUSS YOUR SERIES",
   },
   {
