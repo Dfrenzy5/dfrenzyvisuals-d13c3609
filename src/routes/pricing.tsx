@@ -190,9 +190,9 @@ const tiers: Tier[] = [
       "Short, addictive episodes with a hook at the start and a cliffhanger at the end, built for mobile viewing and vertical drama platforms.",
     includesLabel: "INCLUDES",
     includes: [
-      "Pilot: 3 episodes of up to 90 seconds each, from $1,500",
-      "Standard series: from $250 per finished episode, up to 90 seconds. Dialogue-led scenes with reusable characters and locations",
-      "Premium series: from $450 per finished episode, up to 90 seconds. Action, multiple locations, richer camera work and 1080p finish",
+      "Pilot: 3 episodes of up to 90 seconds each, from $1,500 total ($500 per episode)",
+      "Standard series: from $250 per episode of up to 90 seconds, so 20 episodes start from $5,000. Dialogue-led scenes with reusable characters and locations",
+      "Premium series: from $450 per episode of up to 90 seconds, so 20 episodes start from $9,000. Action, multiple locations, richer camera work and 1080p finish",
       "Minimum order of 20 episodes for a full series",
       "Vertical 9:16 or widescreen 16:9",
       "Character and location design with client approval",
@@ -316,7 +316,8 @@ function TierCard({ t }: { t: Tier }) {
 
   return (
     <article
-      className={`group relative flex flex-col rounded-2xl border p-7 transition-all duration-500 md:p-9 ${accent}`}
+      id={t.name === "MICRO-DRAMA SERIES" ? "micro-drama" : undefined}
+      className={`group relative flex flex-col rounded-2xl border p-7 transition-all duration-500 md:p-9 ${accent}${t.name === "MICRO-DRAMA SERIES" ? " scroll-mt-32" : ""}`}
     >
       {t.badge && (
         <div className="absolute -top-3 left-1/2 -translate-x-1/2 whitespace-nowrap">
@@ -511,6 +512,26 @@ function PricingPage() {
               </Reveal>
             ))}
           </div>
+          <Reveal className="mt-8">
+            <div className="rounded-2xl border border-neon/20 glass-panel p-6 md:p-8">
+              <div className="flex items-center gap-3">
+                <Tv className="h-5 w-5 shrink-0 text-neon-bright" strokeWidth={1.5} />
+                <h3 className="font-display text-base font-black tracking-[0.2em] text-foreground sm:text-lg">MICRO-DRAMA SERIES</h3>
+              </div>
+              <p className="mt-6 text-sm leading-relaxed text-foreground/80">
+                Vertical drama series with short, addictive episodes. Start with a 3-episode pilot, then move to a full series. Micro-drama is priced in US dollars, and Naira quotes are available on request.
+              </p>
+              <Link
+                to="/pricing"
+                search={(prev) => ({ ...prev, region: "intl" })}
+                hash="micro-drama"
+                hashScrollIntoView
+                className="mt-8 block w-full rounded-full border border-neon/40 px-6 py-3.5 text-center font-display text-[11px] font-semibold tracking-[0.35em] text-foreground transition-all hover:border-neon hover:text-neon-bright hover:neon-glow focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-neon"
+              >
+                SEE MICRO-DRAMA RATES
+              </Link>
+            </div>
+          </Reveal>
           <Reveal>
             <div className="mt-8 grid grid-cols-1 gap-4 rounded-2xl border border-neon/15 bg-background/40 p-6 text-sm leading-relaxed text-foreground/75 md:grid-cols-3">
               <p><span className="font-display text-[10px] tracking-[0.3em] text-neon-bright">STARTER</span><br />Fixed scope, paid 100% upfront. Limited to 4 projects per month.</p>
