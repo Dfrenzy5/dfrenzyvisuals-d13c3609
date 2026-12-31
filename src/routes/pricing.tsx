@@ -203,7 +203,7 @@ const tiers: Tier[] = [
     ],
     idealLabel: "IDEAL FOR",
     ideal: ["Drama apps", "YouTube and TikTok series", "Streaming platforms", "Story-led brands"],
-    note: "A paid pilot comes first, so characters, look and pacing are approved before the full series begins. Episodes longer than 90 seconds are priced by runtime. 50% deposit to begin production.",
+    note: "A paid pilot comes first, so characters, look and pacing are approved before the full series begins. The pilot costs more per episode because it covers the one-time setup: character design, locations and visual style. The full series reuses that work, so the rate per episode drops. Episodes longer than 90 seconds are priced by runtime. 50% deposit to begin production.",
     cta: "DISCUSS YOUR SERIES",
   },
   {
